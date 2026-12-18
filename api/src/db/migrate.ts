@@ -7,13 +7,13 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { createPool, ROOT } from "./pool.ts";
+import { connectWithRetry, createPool, ROOT } from "./pool.ts";
 
 const DIR = join(ROOT, "db", "migrations");
 
 async function main(): Promise<void> {
   const pool = createPool();
-  const client = await pool.connect();
+  const client = await connectWithRetry(pool);
   try {
     await client.query(`CREATE TABLE IF NOT EXISTS schema_migrations (
       name text PRIMARY KEY, sha256 text NOT NULL, applied_at timestamptz NOT NULL DEFAULT now())`);

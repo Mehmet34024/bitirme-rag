@@ -171,7 +171,7 @@ Kapatmak: `RAG-API` ve `RAG-WEB` pencerelerinde Ctrl+C, sonra `npm run db:down` 
    cevap **28.12.2026** (bütünlemeye kalanlar için 10.01.2027), altında kaynak kartı ve "doğrulandı" işareti.
    Diğer örnek sorular ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/demo-senaryosu.md).
 3. **"Yemekhane menüsünde bu hafta ne var?"** → "doğrulanmış cevap yok" (belgelerde olmadığı için, doğru davranış).
-4. İsteğe bağlı: `npm test` → 58 test, `fail 0` (1 test ham belge önbelleğine göre atlanabilir).
+4. İsteğe bağlı: `npm test` → 60 test, `fail 0` (1 test ham belge önbelleğine göre atlanabilir).
 
 ### Sorun giderme
 
@@ -193,7 +193,7 @@ Demo için soru listesi ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/dem
 
 | Komut | Ne yapar |
 |---|---|
-| `npm test` | API testleri (58; veritabanı açık olmalı) |
+| `npm test` | API testleri (60; veritabanı açık olmalı) |
 | `npm run test:ingest` | Python ayrıştırma/parçalama/değişiklik tespiti testleri (23) |
 | `npm run search -- "soru" 5` | Erişim izini gösterir (süzme kararları, sıralar, durum) |
 | `npm run eval:mini -- --set data/eval/degerlendirme-seti.json --out ad.json` | Erişim ölçümü (model çağrılmaz) |

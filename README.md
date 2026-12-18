@@ -52,47 +52,140 @@ Güncel sürümün diğer görünümleri:
 
 Sistemin akışı: [proje haritası](docs/rehber/00-genel-bakis.md) ([şema görüntüsü](docs/rehber/img/30-proje-haritasi-sema.png)).
 
-## Gereksinimler
+## Kurulum: sıfırdan çalışır hâle getirme (Windows)
 
-Windows 11 + PowerShell üzerinde denendi. Node.js ≥ 22.18 (geliştirmede 24.15), Docker Desktop, Python 3.12, internet
-(ilk yüklemede gömme modeli ~2,3 GB indirilir), Gemini API anahtarı (ücretsiz katman: https://aistudio.google.com/apikey).
+Proje **Windows 10/11 + PowerShell** için hazırlanmıştır (betikler `.ps1`, Python yolu `.venv\Scripts`). macOS/Linux'ta
+`npm run baslat` ve `ingest:*` komutları bu hâliyle çalışmaz.
 
-## İlk kurulum (bir kez)
+İlk kurulum toplam ~30–40 dakika sürer; bunun çoğu gömme modelinin indirilmesi (~2,3 GB) ve 500 parçanın gömülmesidir (~14 dk,
+CPU). Bu yalnızca **bir kez** yapılır; sonraki açılışlar tek komuttur.
+
+### 1. Gerekli programlar
+
+| Program | Sürüm | Not |
+|---|---|---|
+| [Git](https://git-scm.com/download/win) | güncel | Depoyu indirmek için |
+| [Node.js](https://nodejs.org/) | ≥ 22.18 (geliştirmede 24.15) | npm ile birlikte gelir |
+| [Python](https://www.python.org/downloads/) | 3.12 | Kurulumda **"Add python.exe to PATH"** kutusunu işaretleyin |
+| [Docker Desktop](https://www.docker.com/products/docker-desktop/) | güncel | Veritabanı (PostgreSQL + pgvector) bunun içinde çalışır |
+
+Kurulumdan sonra **yeni** bir PowerShell penceresi açıp kontrol edin; her biri bir sürüm yazmalı:
 
 ```powershell
-cd C:\Users\<kullanıcı>\dev\bitirme-rag
+git --version
+node --version
+npm --version
+python --version
+docker --version
+```
+
+Docker Desktop'ı açın ve sol altta **Engine running** yazana kadar bekleyin.
+
+### 2. Gemini API anahtarı (ücretsiz)
+
+Sistem cevap üretmek için Google Gemini'nin ücretsiz katmanını kullanır.
+
+1. https://aistudio.google.com/apikey adresini açın, Google hesabınızla girin.
+2. **Create API key** düğmesine basın, çıkan anahtarı kopyalayın.
+3. Anahtarı kimseyle paylaşmayın ve depoya koymayın; yalnızca 4. adımdaki `.env` dosyasına yazılır.
+
+Ücretsiz katmanda sorular Google tarafından ürün geliştirmede kullanılabilir: kişisel bilgi içeren soru sormayın.
+
+### 3. Depoyu indirme ve bağımlılıklar
+
+```powershell
+mkdir C:\dev
+cd C:\dev
+git clone https://github.com/Mehmet34024/bitirme-rag.git
+cd bitirme-rag
 npm install
-copy .env.example .env          # .env'i açıp POSTGRES_PASSWORD, DATABASE_URL, LLM_MODEL, LLM_API_KEY değerlerini doldurun
 python -m venv .venv
 .venv\Scripts\python -m pip install -r ingest\requirements.txt
 ```
 
-Ham belgeler (`data/raw`) depoda tutulmaz; kaynak listesi `data/sources/documents.json`'dadır. İndirmek için (istekler arası 2 sn):
+Bundan sonraki **tüm komutlar** `bitirme-rag` klasörünün içinde çalıştırılır.
+
+### 4. Ayar dosyası (.env)
+
+```powershell
+copy .env.example .env
+notepad .env
+```
+
+Açılan dosyada şu satırları değiştirip kaydedin (diğerlerine dokunmayın):
+
+| Satır | Ne yazılır |
+|---|---|
+| `POSTGRES_PASSWORD=` | Kendi seçtiğiniz bir şifre (yalnız harf ve rakam), ör. `rag2026sifre` |
+| `DATABASE_URL=` | Aynı şifre `degistir` yerine: `postgres://rag:rag2026sifre@localhost:5432/rag` |
+| `LLM_API_KEY=` | 2. adımda kopyaladığınız anahtar (boşluk ve tırnak olmadan) |
+
+`LLM_MODEL=gemini-3.5-flash-lite` hazır gelir. Şifre iki satırda **aynı** olmalıdır.
+
+### 5. Belgeleri indirme (~1 dk)
+
+Belgeler depoda tutulmaz; listesi `data/sources/documents.json`'dadır. Okulun sitesinden indirmek için (istekler arası 2 sn beklenir):
 
 ```powershell
 $docs = Get-Content data\sources\documents.json -Raw -Encoding utf8 | ConvertFrom-Json
 foreach ($d in $docs) { New-Item -ItemType Directory -Force (Split-Path $d.rawPath) | Out-Null; if (-not (Test-Path $d.rawPath)) { Invoke-WebRequest $d.url -OutFile $d.rawPath -UseBasicParsing; Start-Sleep 2 } }
 ```
 
-Ardından (Docker Desktop açıkken) ayrıştır, parçala, yükle:
+Sonunda `data\raw` altında 14 dosya olmalı: `(Get-ChildItem data\raw -Recurse -File).Count` → `14`.
+
+### 6. Belgeleri işleme
 
 ```powershell
-npm run db:up
-npm run db:migrate
-npm run ingest:parse
-npm run ingest:chunk
-npm run ingest:load
+npm run ingest:parse      # PDF/HTML -> metin (data\parsed)
+npm run ingest:chunk      # metin -> parçalar; son satır "TOPLAM: 500 parça" olmalı
+npm run test:ingest       # 23 test, sonda "OK"
 ```
 
-## Başlatma (her seferinde, tek komut)
+### 7. Veritabanı ve yükleme (Docker Desktop açık olmalı)
+
+```powershell
+npm run db:up             # veritabanı konteynerini açar (ilk seferde imaj iner)
+npm run db:migrate        # şemayı günceller
+npm run ingest:load       # gömme modeli iner (~2,3 GB, bir kez) ve 500 parça yüklenir (~14 dk)
+```
+
+`ingest:load` sırasında uzun süre yeni satır çıkmaması normaldir (model indiriliyor). Yarıda kalırsa aynı komut yeniden
+çalıştırılabilir.
+
+### 8. Çalıştırma (her seferinde, tek komut)
 
 ```powershell
 npm run baslat
 ```
 
 Veritabanını açar, sağlıklı olmasını bekler, bekleyen migration'ları uygular, API'yi (`RAG-API`) ve arayüzü (`RAG-WEB`) ayrı
-pencerelerde başlatır ve API sağlık kontrolünü bekler. Arayüz: http://localhost:5173 — API: http://localhost:3000/api/v1
-(sözleşme: [docs/api-sozlesmesi.md](docs/api-sozlesmesi.md)). Kapatmak: iki pencerede Ctrl+C, sonra `npm run db:down`.
+pencerelerde başlatır ve API sağlık kontrolünü bekler. Tarayıcıda **http://localhost:5173** adresini açın.
+API: http://localhost:3000/api/v1 (sözleşme: [docs/api-sozlesmesi.md](docs/api-sozlesmesi.md)).
+
+Kapatmak: `RAG-API` ve `RAG-WEB` pencerelerinde Ctrl+C, sonra `npm run db:down` (veriler korunur).
+
+### 9. Çalıştığını doğrulama
+
+1. http://localhost:3000/api/v1/health → `"status":"ok"`, `"db":"ok"`, `"llm":"ok"` görünmeli.
+2. Arayüzde **"Ara rapor ne zaman?"** yazın → müfredat sorulur → **2021** → ders sorulur → **Bitirme Projesi I (YMÜ401)** →
+   cevap **28.12.2026** (bütünlemeye kalanlar için 10.01.2027), altında kaynak kartı ve "doğrulandı" işareti.
+   Diğer örnek sorular ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/demo-senaryosu.md).
+3. **"Yemekhane menüsünde bu hafta ne var?"** → "doğrulanmış cevap yok" (belgelerde olmadığı için, doğru davranış).
+4. İsteğe bağlı: `npm test` → 58 test, `fail 0` (1 test ham belge önbelleğine göre atlanabilir).
+
+### Sorun giderme
+
+| Belirti | Çözüm |
+|---|---|
+| `npm.ps1 cannot be loaded because running scripts is disabled` | PowerShell'de bir kez: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (sonra pencereyi yeniden açın) |
+| `python` yazınca Microsoft Store açılıyor | Python 3.12'yi python.org'dan "Add to PATH" işaretli kurun, yeni pencere açın |
+| `db:up`: Docker'a bağlanamıyor | Docker Desktop açık ve "Engine running" olmalı. Açılmıyorsa tamamen kapatıp (sistem tepsisinden Quit) yeniden açın. **"Reset to factory defaults" kullanmayın** (veritabanı silinir) |
+| `db:up`: `port is already allocated` (5432) | Bilgisayarda başka PostgreSQL çalışıyor: `.env`'de `POSTGRES_PORT=5433` yapın ve `DATABASE_URL`'deki `5432`'yi de `5433` yapın |
+| `password authentication failed` | `.env`'deki iki şifre farklı. Düzeltin; veritabanı **ilk** şifreyle oluşturulduysa `docker compose down -v` (veritabanını siler) ve 7. adımı tekrarlayın |
+| Arayüzde "API'ye ulaşılamadı" | `RAG-API` penceresindeki hatayı okuyun; genellikle Docker kapalıdır |
+| Her soruya "doğrulanmış cevap yok" / sağlıkta `"llm":"unconfigured"` | `LLM_API_KEY` boş ya da yanlış; `.env`'i düzeltip `npm run baslat` |
+| `429` / "çok fazla istek" | Gemini ücretsiz katman sınırı; arayüzdeki geri sayım bitince tekrar sorun |
+| Port 3000 veya 5173 dolu | Açık kalan eski `RAG-API` / `RAG-WEB` pencerelerini kapatın |
 
 Demo için soru listesi ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/demo-senaryosu.md).
 
@@ -100,7 +193,7 @@ Demo için soru listesi ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/dem
 
 | Komut | Ne yapar |
 |---|---|
-| `npm test` | API testleri (52; veritabanı açık olmalı) |
+| `npm test` | API testleri (58; veritabanı açık olmalı) |
 | `npm run test:ingest` | Python ayrıştırma/parçalama/değişiklik tespiti testleri (23) |
 | `npm run search -- "soru" 5` | Erişim izini gösterir (süzme kararları, sıralar, durum) |
 | `npm run eval:mini -- --set data/eval/degerlendirme-seti.json --out ad.json` | Erişim ölçümü (model çağrılmaz) |
@@ -118,7 +211,7 @@ Demo için soru listesi ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/dem
 - **Soru yazımı:** Türkçe karaktersiz yazım külliyattan tamamlanır ("butunleme" → "bütünleme"), ama yazım hatası ("zmn"),
   eş anlamlı ("vize" = ara sınav) ve devam sorusu ("peki 2018 için?") tanınmaz (rehber 10, insansı deneme).
 - **Dil modeli:** ücretsiz katman (dakikalık / günlük sınır); aynı soru farklı koşuda biraz farklı cevaplanabilir (bkz. iki koşu).
-- **Denenmeyenler:** başka bir bilgisayarda sıfırdan kurulum; arayüz bileşen testi; yalnızca Edge tarayıcısı.
+- **Denenmeyenler:** macOS/Linux; arayüz bileşen testi; yalnızca Edge tarayıcısı.
 
 ## Klasörler
 

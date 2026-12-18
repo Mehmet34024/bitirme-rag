@@ -1,6 +1,7 @@
 {
   "name": "bitirme-rag",
   "private": true,
+  "license": "MIT",
   "description": "Üniversite Dokümanları İçin RAG Tabanlı Türkçe Soru-Cevap Sistemi",
   "workspaces": [
     "api",

@@ -9,7 +9,7 @@ npm run check:sources
 Sistemin kullandığı 14 belgenin kaynak adresini sırayla yoklar ve her biri için **aynı / değişti / erişilemedi** der.
 Sonuç konsola ve `data/sources/degisiklik-raporu.json` dosyasına yazılır. **Hiçbir şeyi güncellemez**: veritabanı, `data/raw`
 ve `data/parsed` aynı kalır. "Değişti" çıkarsa yeni sürüm elle incelenip yüklenir (`ingest:parse` → `ingest:chunk` → `ingest:load`).
-Tam otomatik güncelleme hattı Bitirme II işidir (`FIKIRLER.txt`).
+Tam otomatik güncelleme hattı Bitirme II işidir (`docs/FIKIRLER.txt`).
 
 **Neden:** yeni takvim ya da yönerge yayımlandığında eski kaydın sistemde sessizce kalmasını önlemek. Projenin özü "eski sürümü
 güncel diye vermemek"; bu araç bunun belge toplama tarafındaki uyarı adımı.

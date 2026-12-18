@@ -1,0 +1,9 @@
+# Satır sonları depoda LF tutulur; Windows'ta çalışma kopyası Git ayarına göre dönüştürülür
+* text=auto
+
+# İkili dosyalar: satır sonu dönüşümü ve metin farkı uygulanmaz
+*.png  binary
+*.jpg  binary
+*.docx binary
+*.pptx binary
+*.onnx binary

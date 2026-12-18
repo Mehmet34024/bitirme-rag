@@ -143,10 +143,9 @@ var; eski dönem takviminde de başka bir ara rapor tarihi (08.06.2026) var.
 ### 4.9 Diğer dosyalar
 | Dosya | İşi |
 |---|---|
-| `DEVIR.txt` | Oturumlar arası kararlar ve durum (her oturumda önce okunur) |
-| `FIKIRLER.txt` | Uygulanmamış iyileştirme fikirleri (kapsam dışı tutulanlar) |
+| `docs/FIKIRLER.txt` | Uygulanmamış iyileştirme fikirleri (kapsam dışı tutulanlar) |
 | `docs/belge-adaylari.md` | Onaylanan 14 belgenin seçim gerekçesi |
-| `api/test/*.test.ts` | 50 otomatik test (sahte modelle; gerçek API'ye gitmez) |
+| `api/test/*.test.ts` | 60 otomatik test (sahte modelle; gerçek API'ye gitmez) |
 | `scripts/pencere-goruntusu.ps1` | Rehber ekran görüntülerini almak için |
 | `.env` / `.env.example` | Şifre ve API anahtarı (git dışı) / şablon |
 
@@ -173,7 +172,7 @@ var; eski dönem takviminde de başka bir ara rapor tarihi (08.06.2026) var.
 4. **%90 kaynak hedefi:** sözcük aramasının IDF ağırlıklı yapılmasıyla 50'lik sette %94,9, ayrı doğrulama setinde 13/13 (Rehber 11
    §9; iki koşu). 8 pasaj denendi, fayda yok (§8). "Alıntı sorudaki şarta uyuyor mu" denetimi (e20) yapılmadı.
 5. **Belge güncelleme elle:** yeni duyuru çıkınca ayrıştırma-parçalama-yükleme elle çalıştırılıyor. Kayıtlı belgelerin değişip
-   değişmediği `npm run check:sources` ile denetlenir (Rehber 12); yeni adreste yayımlanan belge yakalanmaz (otomatik hat: `FIKIRLER.txt`).
+   değişmediği `npm run check:sources` ile denetlenir (Rehber 12); yeni adreste yayımlanan belge yakalanmaz (otomatik hat: `docs/FIKIRLER.txt`).
 6. **Test edilmeyenler:** arayüz bileşen testi yok; 429/504 hataları arayüzde canlı tetiklenmedi; yalnızca Edge'de denendi.
 7. **Ücretsiz model sınırı:** Flash-Lite'ın günlük istek sınırı bilinmiyor (değerlendirmede ~80 çağrıda sınıra takılmadı).
 8. **git:** henüz commit yok.

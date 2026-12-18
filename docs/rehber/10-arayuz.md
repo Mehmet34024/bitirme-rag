@@ -103,7 +103,7 @@ eski sürüm), modele giden 5 pasajın RRF/kosinüs/sıra bilgisi, alıntı doğ
 (#17, 28.12.2026) hem "bütünlemeye kalan öğrencilerin ara raporu" (#29, 10.01.2027) satırı var, soru hangisini sormuyor.
 
 **Seçenekler:** (A) erişim netleştirmesine "hangi ara rapor?" adımı (sözleşme değişir, yalnızca ara rapora özgü) →
-`FIKIRLER.txt`'ye yazıldı; (B) istem düzeyinde çözüm → **uygulandı** (Mehmet kararı, 16.12.2026); (C) olduğu gibi bırakmak.
+`docs/FIKIRLER.txt`'ye yazıldı; (B) istem düzeyinde çözüm → **uygulandı** (Mehmet kararı, 16.12.2026); (C) olduğu gibi bırakmak.
 
 **B — `prompt.ts`:**
 - Kural 3: soru olayı BELİRLİ adlandırıyorsa yalnızca o olay ("birinci ara rapor" ≠ "ikinci" ≠ "kitapçık") — m04 gibi
@@ -191,7 +191,7 @@ soru, Enter'a art arda basma, netleştirme düğmeleri, "Neden bu kaynak?", kayn
 değişmiyor (denendi). Erişim ölçümü üç sette yeniden koşuldu (`sonuclar/tr-erisim-{mini,50,dogrulama}.json`): IDF sonuçlarıyla
 süreler hariç **birebir aynı**. Kayıtlı yanıt ölçümlerinde "tarih+ek" kalıbı hiç yok → yanıt ölçümleri de değişmez.
 
-**Bulunan ama düzeltilmeyen (yeni özellik; Bitirme II, FIKIRLER.txt):** "vize" = "ara sınav" eş anlamlısı tanınmıyor; devam
+**Bulunan ama düzeltilmeyen (yeni özellik; Bitirme II, docs/FIKIRLER.txt):** "vize" = "ara sınav" eş anlamlısı tanınmıyor; devam
 sorusu ("peki 2018 için?") önceki soruyu bilmiyor (sunucu oturum tutmaz, sözleşme gereği); "final/bütünleme ne zaman" genel
 takvim sorusu bitirme takvimine çekilip müfredat soruyor (bilinen yönlendirme sorunu; müfredat seçilince doğru genel tarih
 geliyor); yazım hatası ("zmn") düzeltilmiyor; "2021" tek başına müfredat sayılmıyor (bilerek dar).

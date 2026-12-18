@@ -1,5 +1,13 @@
 # Üniversite Dokümanları İçin RAG Tabanlı Türkçe Soru-Cevap Sistemi
 
+[![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-blue.svg)](LICENSE)
+![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522.18-339933?logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17%20%2B%20pgvector-4169E1?logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+
 Fırat Üniversitesi (Yazılım Mühendisliği / Mühendislik Fakültesi) yönetmelik, yönerge, akademik takvim ve duyurularına Türkçe soru
 soran öğrenciye **kaynağı ve birebir alıntısıyla** cevap veren sistem. Bitirme Projesi I (2026-2027 Güz), Mehmet Açıkgöz.
 
@@ -19,6 +27,10 @@ Soru -> bağlam çıkarımı -> metaveri/sürüm süzmesi -> hibrit arama (vekt�
 ```
 
 Ayrıntılı, kodsuz anlatım ve şema: [docs/rehber/00-genel-bakis.md](docs/rehber/00-genel-bakis.md).
+
+**İçindekiler:** [Sonuçlar](#sonuçlar-50-soruluk-dondurulmuş-set--16-soruluk-ayrı-doğrulama-seti) ·
+[Ekran görüntüleri](#ekran-görüntüleri) · [Kurulum](#kurulum-sıfırdan-çalışır-hâle-getirme-windows) ·
+[Test ve ölçüm](#test-ve-ölçüm-komutları) · [Bilinen sınırlar](#bilinen-sınırlar) · [Klasörler](#klasörler) · [Lisans](#lisans)
 
 ## Sonuçlar (50 soruluk dondurulmuş set + 16 soruluk ayrı doğrulama seti)
 
@@ -217,4 +229,11 @@ Demo için soru listesi ve beklenen sonuçlar: [docs/demo-senaryosu.md](docs/dem
 
 `api/` Node API (erişim, yanıt, doğrulama, değerlendirme) · `web/` React + Vite arayüz · `ingest/` Python ayrıştırma ve parçalama ·
 `db/migrations/` şema · `data/sources/` belge listesi ve kayıtlar · `data/eval/` dondurulmuş soru setleri ve sonuçlar ·
-`docs/rehber/` adım adım anlatım (01–12) · `scripts/` başlatma ve ekran görüntüsü betikleri.
+`docs/rehber/` adım adım anlatım (00–12) · `docs/FIKIRLER.txt` Bitirme II için fikir havuzu ·
+`scripts/` başlatma ve ekran görüntüsü betikleri.
+
+## Lisans
+
+[MIT](LICENSE) © 2026 Mehmet Açıkgöz. Belgeler (`data/`) Fırat Üniversitesi'nin herkese açık sayfalarından indirilir ve
+kurumun kendi koşullarına tabidir; depoda belge dosyalarının kendisi yoktur, yalnızca adresleri, kayıtları ve ölçüm
+sonuçlarındaki kısa alıntılar bulunur.

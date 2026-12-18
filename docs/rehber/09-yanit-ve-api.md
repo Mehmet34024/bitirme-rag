@@ -92,7 +92,7 @@ varsayılan Vite `http://localhost:5173`), 5xx ayrıntısı yalnızca sunucu log
   `insufficient_evidence` sayıyor. Ardından m01 ve m02 30 sn zaman aşımına düştü.
 - **Ücretsiz katman sınırı:** API'nin 429 mesajı: `gemini-4-hydrogen` için **günde 20 istek** (Free Tier). Mini set tek koşuda
   13 çağrı harcıyor; 40-50 soruluk set bu modelle bir günde ölçülemez. 429 yanıtında `retry-after` başlığı yok.
-- Ham sonuç dosyası korunmadı (aşağıdaki Flash-Lite koşusu `gun5-yanit.json`'un üzerine yazdı); özet bu tabloda ve DEVIR'de.
+- Ham sonuç dosyası korunmadı (aşağıdaki Flash-Lite koşusu `gun5-yanit.json`'un üzerine yazdı); özet bu tablodadır.
 
 ## 8. İkinci model: `gemini-3.5-flash-lite` (16.12.2026, mini set, today=2026-12-16)
 

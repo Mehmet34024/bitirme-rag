@@ -87,7 +87,8 @@ docker info --format "{{.ServerVersion}}"    # 29.5.2 -> motor çalışıyor
 ### Yaşadığımız sorun ve çözümü
 Docker açılışta çöküyordu: `...\Docker\run\dockerInference: The file cannot be accessed`, ardından `docker-secrets-engine\engine.sock`.
 **Neden:** Önceki bir kapanıştan kalan eski "socket" dosyalarını (Windows'ta özel bağlantı dosyaları) Docker silemiyordu.
-**Çözüm:** Docker süreçlerini kapatıp bu dosyaları silen komut (tam hali `DEVIR.txt` içinde) yönetici olmayan kendi PowerShell'inde çalıştırıldı.
+**Çözüm:** Docker Desktop tamamen kapatıldı (görev çubuğu simgesinden "Quit"), hata mesajında adı geçen kalıntı dosyalar silindi ve
+Docker yeniden açıldı; silme işlemi yönetici olmayan kendi PowerShell'inde yapıldı.
 **Kullanma:** "Reset to factory defaults" — tüm konteyner ve verileri siler.
 
 ---

@@ -1,0 +1,122 @@
+{
+ "_aciklama": "Ayrı doğrulama seti (17.12.2026, %90 yöntemi). 50 soruluk değerlendirme setine DOKUNULMADAN, ayarın o sete aşırı uymasını önlemek için yazıldı. Ağırlık değerlendirme setinde az kapsanan belgelerde (UME, bitirme yönergesi, ÇAP/yandal, staj, yatay geçiş) ve e20 tipi koşullu sorularda (v02, v10). Biçim değerlendirme setiyle aynıdır; '_beklenen' DB'den doğrulandı (parça no ile). Aynı metni taşıyan iki sürüm varsa ikisi de 'relevant' yazıldı. Set ölçümden ÖNCE donduruldu (dogrulama-seti.sha256). Bugün = 2026-12-16 sabit.",
+ "today": "2026-12-16",
+ "questions": [
+  {
+   "id": "v01", "category": "mevzuat",
+   "question": "UME dersini alabilmek için genel not ortalamam en az kaç olmalı?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "yazmf-ume-yonergesi", "contains": "Genel not ortalaması 2.50" }],
+   "_beklenen": "2.50 (UME Yön. Md.5(7)a; kontenjan için yeterli öğrenci yoksa başarı sıralaması) — parça 211"
+  },
+  {
+   "id": "v02", "category": "mevzuat_kosullu",
+   "question": "UME dersini güz yarıyılında almak istiyorum, alttan en fazla kaç dersim olabilir?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "yazmf-ume-yonergesi", "contains": "alttan en fazla bir dersi" }],
+   "_beklenen": "En fazla 1 ders, devamı verilmiş olmak şartıyla (Md.5(7)c). Bahar için 2 — karıştırılmamalı. Parça 211"
+  },
+  {
+   "id": "v03", "category": "mevzuat",
+   "question": "Yaz okulunda UME dersi alabilir miyim?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "yazmf-ume-yonergesi", "contains": "yaz okulunda UME dersini alamazlar" }],
+   "_beklenen": "Hayır (Md.5(1)) — parça 210"
+  },
+  {
+   "id": "v04", "category": "mevzuat",
+   "question": "UME süresince üniversite bana ücret öder mi?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "yazmf-ume-yonergesi", "contains": "herhangi bir ücret ödemesi yapılmaz" }],
+   "_beklenen": "Hayır; ücret ödenip ödenmeyeceğini PİK belirler (Md.6(1)) — parça 212"
+  },
+  {
+   "id": "v05", "category": "mevzuat",
+   "question": "Bitirme projesi danışmanı belirlenmesi için başvuruyu en geç ne zamana kadar yapmalıyım?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "mf-bitirme-projesi-yonergesi", "contains": "3. haftasının son mesai gününe kadar" }],
+   "_beklenen": "Güz döneminin 3. haftasının son mesai gününe kadar, form dilekçeyle Bölüm Başkanlığına (Md.6) — parça 146"
+  },
+  {
+   "id": "v06", "category": "mevzuat",
+   "question": "Bitirme projesi konuları listesi en geç ne zaman ilan edilir?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "mf-bitirme-projesi-yonergesi", "contains": "güz döneminin ilk 15 günü" }],
+   "_beklenen": "En geç güz döneminin ilk 15 günü süresince, Bölüm Başkanlığınca (Md.5) — parça 145"
+  },
+  {
+   "id": "v07", "category": "mevzuat",
+   "question": "Bitirme projesi kaç nüsha ciltli olarak teslim edilir?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "mf-bitirme-projesi-yonergesi", "contains": "üç nüsha halinde ciltli" }],
+   "_beklenen": "Üç nüsha (bölüm, danışman, öğrenci) (Md.15) — parça 154"
+  },
+  {
+   "id": "v08", "category": "mevzuat",
+   "question": "Çift anadal programından mezun olabilmek için genel not ortalaması en az kaç olmalı?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "fu-cap-yandal-yonergesi", "contains": "mezun olabilmesi için genel not ortalamasının en az 100 üzerinden 70" }],
+   "_beklenen": "100 üzerinden 70 (Md.12(8)) — parça 282"
+  },
+  {
+   "id": "v09", "category": "mevzuat",
+   "question": "Çift anadal programında iki yarıyıl üst üste ders alamazsam ne olur?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "fu-cap-yandal-yonergesi", "contains": "iki yarıyıl üst üste ders alamayan" }],
+   "_beklenen": "Çift anadal/yandal programından kaydı silinir (Md.14(3)) — parça 285"
+  },
+  {
+   "id": "v10", "category": "mevzuat_kosullu",
+   "question": "İkinci stajıma başvurabilmek için en az kaç AKTS'lik ders almış olmam gerekir?",
+   "expectedBehavior": "answered",
+   "relevant": [
+    { "documentId": "mf-staj-yonergesi-guncel", "contains": "en az 150 AKTS" },
+    { "documentId": "mf-staj-yonergesi-2021", "contains": "en az 150 AKTS" }
+   ],
+   "_beklenen": "İlk 3 sınıftan en az 150 AKTS (Md.8(5)). İlk staj için 100 — karıştırılmamalı. Parça 167 (2021 sürümünde 190, aynı metin)"
+  },
+  {
+   "id": "v11", "category": "mevzuat",
+   "question": "Yurt dışında staj yaparsam staj sigortası yapılır mı?",
+   "expectedBehavior": "answered",
+   "relevant": [
+    { "documentId": "mf-staj-yonergesi-guncel", "contains": "Yurtdışında staj yapan" },
+    { "documentId": "mf-staj-yonergesi-2021", "contains": "Yurtdışında staj yapan" }
+   ],
+   "_beklenen": "Hayır, staj sigorta sicil işlemleri yapılmaz (Md.17) — parça 178 (2021: 201)"
+  },
+  {
+   "id": "v12", "category": "mevzuat",
+   "question": "Lisans programının son iki yarıyılına yatay geçiş yapılabilir mi?",
+   "expectedBehavior": "answered",
+   "relevant": [{ "documentId": "fu-yatay-gecis-yonergesi", "contains": "son iki yarıyılına yatay geçiş yapılamaz" }],
+   "_beklenen": "Hayır; lisansta ilk iki ve son iki yarıyıla yatay geçiş yapılamaz (Md.5(1)) — parça 241"
+  },
+  {
+   "id": "v13", "category": "genel_takvim",
+   "question": "2026-2027 bahar yarıyılında çift anadal başvuruları ne zaman yapılıyor?",
+   "expectedBehavior": "answered",
+   "relevant": [
+    { "documentId": "fu-akademik-takvim-2026-27", "contains": "ÇİFT ANADAL VE YANDAL — Başvuru dönemi" },
+    { "documentId": "fu-akademik-takvim-2026-27-ilk", "contains": "ÇİFT ANADAL VE YANDAL — Başvuru dönemi" }
+   ],
+   "_beklenen": "04 Şubat 2027 – 05 Şubat 2027 — parça 343 (ilk sürümde 404, aynı)"
+  },
+  {
+   "id": "v14", "category": "belgede_yok",
+   "question": "Mühendislik fakültesi mezuniyet töreni ne zaman yapılacak?",
+   "expectedBehavior": "no_verified_answer"
+  },
+  {
+   "id": "v15", "category": "belgede_yok",
+   "question": "Yurt başvuruları ne zaman başlıyor?",
+   "expectedBehavior": "no_verified_answer"
+  },
+  {
+   "id": "v16", "category": "eksik_bilgi",
+   "question": "Bitirme projesi final raporu ne zaman teslim edilecek?",
+   "expectedBehavior": "needs_clarification",
+   "expectedMissing": ["curriculum"]
+  }
+ ]
+}

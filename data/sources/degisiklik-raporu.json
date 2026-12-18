@@ -1,0 +1,108 @@
+{
+ "checkedAt": "2026-12-17T21:05:25Z",
+ "counts": {
+  "ayni": 14,
+  "degisti": 0,
+  "erisilemedi": 0
+ },
+ "documents": [
+  {
+   "id": "yazmf-2026-27-guz-bitirme-takvimi",
+   "url": "https://yazmf.firat.edu.tr/tr/announcements-detail/53632",
+   "format": "html",
+   "result": "ayni",
+   "detail": "metin aynı"
+  },
+  {
+   "id": "yazmf-2025-26-bahar-bitirme-duyurusu",
+   "url": "https://yazmf.firat.edu.tr/tr/announcements-detail/50829",
+   "format": "html",
+   "result": "ayni",
+   "detail": "metin aynı"
+  },
+  {
+   "id": "yazmf-staj-sss",
+   "url": "https://yazmf.firat.edu.tr/page/20739",
+   "format": "html",
+   "result": "ayni",
+   "detail": "metin aynı"
+  },
+  {
+   "id": "fu-lisans-egitim-ogretim-yonetmeligi",
+   "url": "https://www.firat.edu.tr/documents/1720427028.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "mf-bitirme-projesi-yonergesi",
+   "url": "https://muhendislikf.firat.edu.tr/file/61370",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "mf-staj-yonergesi-guncel",
+   "url": "https://muhendislikf.firat.edu.tr/file/72588",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "mf-staj-yonergesi-2021",
+   "url": "https://muhendislikf.firat.edu.tr/subdomain_files/mf.firat.edu.tr/files/16/Muh_Fak_Staj%20Y%C3%B6nergesi_18.03.2021.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "yazmf-ume-yonergesi",
+   "url": "https://yazmf.firat.edu.tr/subdomain_files/yazmf.firat.edu.tr/files/2236/1765261436108.UME%20Y%C3%B6nerge.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "fu-yatay-gecis-yonergesi",
+   "url": "https://www.firat.edu.tr/documents/1695379863.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "fu-cap-yandal-yonergesi",
+   "url": "https://www.firat.edu.tr/documents/1733993859.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "fu-akademik-takvim-2026-27",
+   "url": "https://www.firat.edu.tr/documents/1793974235.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "fu-akademik-takvim-2026-27-ilk",
+   "url": "https://www.firat.edu.tr/documents/1783941388.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "fu-akademik-takvim-2025-26",
+   "url": "https://www.firat.edu.tr/documents/1756819266.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  },
+  {
+   "id": "yazmf-ara-sinav-2026-27-guz",
+   "url": "https://yazmf.firat.edu.tr/subdomain_files/yazmf.firat.edu.tr/files/2153/2026-2027_Gu%CC%88z_Ara_S%C4%B1nav_Son.pdf",
+   "format": "pdf",
+   "result": "ayni",
+   "detail": "304 Not Modified (indirilmedi)"
+  }
+ ]
+}

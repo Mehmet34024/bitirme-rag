@@ -1,0 +1,13 @@
+{
+  "name": "@bitirme-rag/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@google/genai": "3.10.0",
+    "@huggingface/transformers": "4.3.2",
+    "pg": "8.23.1"
+  }
+}

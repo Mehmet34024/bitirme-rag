@@ -1,0 +1,440 @@
+{
+  "set": "data/eval/mini-set.json",
+  "today": "2026-12-16",
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "behavior": "15/15",
+      "sourceMatch": "11/11",
+      "quoteRejected": 0,
+      "avgGenerationMs": 3362,
+      "llmCalls": 13,
+      "inputTokens": 24630,
+      "outputTokens": 2272,
+      "perQuestion": [
+        {
+          "id": "m01",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2025-2026 Bahar döneminde 2021 müfredatıyla Bitirme Projesi I dersini alan öğrenciler için birinci ara rapor tesliminin son tarihi 08.06.2026 olarak belirlenmiştir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır: 2021 MÜFREDATI Güz dönemi Bitirme Projesi – I dersini ilk defa alarak kalan ve/veya Bahar Döneminde Bitirme Projesi – I Dersini ilk defa alarak süreci yeniden başlayan öğrenciler için bitirme ödevi süreci: 08.06.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "08.06.2026",
+                "supported": true
+              },
+              {
+                "value": "2025",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1701
+        },
+        {
+          "id": "m02",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2021 müfredatı ve Bitirme Projesi I (YMU401) dersi 2026-2027 Güz dönemi için öğrencilerin danışmanlara birinci ara rapor tesliminin son tarihi 28.12.2026 tarihidir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır.: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak KALAN ve/veya Güz Döneminde Bitirme Projesi–I dersini İLK DEFA alarak süreci yeniden başlayan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "28.12.2026",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 3941
+        },
+        {
+          "id": "m03",
+          "expected": "needs_clarification",
+          "got": "needs_clarification",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "totalMs": 90
+        },
+        {
+          "id": "m04",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "verification": null,
+          "totalMs": 923
+        },
+        {
+          "id": "m05",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2018 müfredatına tabi olan öğrenciler için 2026 – 2027 Güz döneminde bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 26.10.2026 23:59 olarak belirlenmiştir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi: 2018 MÜFREDATI Bu müfredata tabi olan öğrenciler için Bitirme Projesi süreci: 26.10.2026 23:59",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "26.10.2026",
+                "supported": true
+              },
+              {
+                "value": "2018",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "23",
+                "supported": true
+              },
+              {
+                "value": "59",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 13248
+        },
+        {
+          "id": "m06",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2021 müfredatı Bitirme Projesi II dersi kapsamında, normal öğrenciler için bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026; bütünlemeye kalan öğrenciler için ise 10.01.2027 tarihidir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              },
+              {
+                "passage": "P3",
+                "quote": "Bütünlemeye kalan öğrencilerin danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 10.01.2027",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "28.12.2026",
+                "supported": true
+              },
+              {
+                "value": "10.01.2027",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 14287
+        },
+        {
+          "id": "m07",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 eğitim-öğretim yılı güz yarıyılında uluslararası önlisans ve lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 (Cuma) tarihinde bitmektedir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Uluslararası öğrencilerin kesin kayıtları (Önlisans ve lisans düzeyleri için): Güz yarıyılı başlangıç: 01 Temmuz 2026 (Çarş.); Güz yarıyılı bitiş: 27 Kasım 2026 (Cuma)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "27 kasım 2026",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1453
+        },
+        {
+          "id": "m08",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Mühendislik Fakültesi Staj Yönergesi'ne göre toplam staj süresi en az 40 işgünüdür.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P2",
+                "quote": "MADDE 8- (1) Toplam staj süresi en az 40 işgünüdür.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "40",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1434
+        },
+        {
+          "id": "m09",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliği'ne göre öğrenci, ilk kez aldığı veya devamsızlığı nedeniyle tekrarlayacağı teorik derslerin en az %70’ine devam etmek zorundadır.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "MADDE 22- (1) Öğrenci, ilk kez aldığı veya devamsızlığı nedeniyle tekrarlayacağı teorik derslerin en az %70’ine, teorik ders dışındaki her türlü uygulama çalışmasının en az %80’ine devam etmek zorundadır.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "%70",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1631
+        },
+        {
+          "id": "m10",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi Çift Anadal ve Yandal Yönergesi'ne göre, öğrencinin çift anadal programına başvurabilmesi için başvuru sırasındaki genel not ortalamasının dörtlük sistemde en az 2.72; yüzlük sistemde 70 olması gerekir. Alternatif olarak, anadal diploma programındaki genel not ortalaması en az 2.70 olan ancak anadal diploma programının ilgili sınıfında başarı sıralaması itibarı ile en üst %20’sinde yer almayan öğrencilerden çift anadal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere puana sahip olanlar da başvurabilir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P3",
+                "quote": "(6) Öğrencinin çift anadal programına başvurabilmesi için başvurduğu döneme kadar anadal lisans programında tüm dersleri almış, başarmış, başvuru sırasındaki genel not ortalamasının dörtlük sistemde en az 2.72; yüzlük sistemde 70 olması ve anadal programının ilgili sınıfında başarı sıralaması itibari ile en üst %20’sinde bulunması gerekir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              },
+              {
+                "passage": "P2",
+                "quote": "(5) Anadal diploma programındaki genel not ortalaması en az 2.70 olan ancak anadal diploma programının ilgili sınıfında başarı sıralaması itibarı ile en üst %20’sinde yer almayan öğrencilerden çift anadal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere puana sahip olanlar da çift anadal programına başvurabilirler.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "%20",
+                "supported": true
+              },
+              {
+                "value": "2.72",
+                "supported": true
+              },
+              {
+                "value": "70",
+                "supported": true
+              },
+              {
+                "value": "2.70",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1671
+        },
+        {
+          "id": "m11",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz Yarıyılı Yazılım Mühendisliği Bölümü YMU2101 Nesne Tabanlı Programlama ara sınavı 19.11.26 perşembe günü saat 16:00'da yapılacaktır.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "YMÜ2101 Nesne Tabanlı Programlama: 19.11.26 perş: 16:00; Sınıflar: Amfi 1,2,3,PC lab.; Görevliler: HY,KA,NÖ,CK",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "19.11.26",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "16",
+                "supported": true
+              },
+              {
+                "value": "00",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1217
+        },
+        {
+          "id": "m12",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Staj evrakları hangi sebeple olursa olsun e-posta veya kargo ile gönderilemez, elden teslim edilmektedir.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Hayır, hangi sebeple olursa olsun evraklar elden teslim edilmektedir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "totalMs": 1017
+        },
+        {
+          "id": "m13",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz dönemindeki Mühendislik Fakültesi Bitirme Projesi Yönergesi'ne göre bitirme projesi dersi her öğretim yılının güz ve bahar yarıyıllarında açılır.",
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "MADDE 3- (1) Bitirme projesi dersi, her öğretim yılının güz ve bahar yarıyıllarında açılır.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "totalMs": 1236
+        },
+        {
+          "id": "m14",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "totalMs": 82
+        },
+        {
+          "id": "m15",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "verification": null,
+          "totalMs": 1116
+        }
+      ]
+    }
+  ]
+}

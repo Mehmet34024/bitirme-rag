@@ -1,0 +1,30 @@
+{
+  "name": "bitirme-rag",
+  "private": true,
+  "description": "Üniversite Dokümanları İçin RAG Tabanlı Türkçe Soru-Cevap Sistemi",
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down",
+    "baslat": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/baslat.ps1",
+    "db:migrate": "node api/src/db/migrate.ts",
+    "ingest:load": "node api/src/ingest/load.ts",
+    "search": "node api/src/retrieval/searchCli.ts",
+    "eval:mini": "node api/src/eval/miniEval.ts",
+    "api": "node api/src/server.ts",
+    "eval:answer": "node api/src/eval/answerEval.ts",
+    "ingest:parse": ".venv\\Scripts\\python -I ingest/parse.py",
+    "ingest:chunk": ".venv\\Scripts\\python -I ingest/chunk.py",
+    "test:ingest": ".venv\\Scripts\\python -I -m unittest discover -s ingest -v",
+    "check:sources": ".venv\\Scripts\\python -I ingest/check_sources.py",
+    "web": "npm run dev -w web",
+    "web:build": "npm run build -w web"
+  }
+}

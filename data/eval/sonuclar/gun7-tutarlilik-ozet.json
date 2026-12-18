@@ -1,0 +1,227 @@
+{
+  "runs": [
+    "gun7-yanit.json",
+    "gun7-tutarlilik-1.json",
+    "gun7-tutarlilik-2.json",
+    "gun7-tutarlilik-3.json"
+  ],
+  "consistency": [
+    {
+      "id": "m04",
+      "statuses": [
+        "no_verified_answer",
+        "no_verified_answer",
+        "no_verified_answer",
+        "no_verified_answer"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": true,
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "m06",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2021 müfredatı Bitirme Projesi II (YMU414) dersi kapsamında, normal öğrenciler için bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026, bütünlemeye kalan öğrenciler için ise 10.01.2027 tarihidir.",
+        "2021 müfredatı Bitirme Projesi II (YMU414) dersi kapsamında, 2026-2027 Güz döneminde bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026 olarak belirlenmiştir. Bütünlemeye kalan öğrencilerin danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi ise 10.01.2027 tarihidir.",
+        "2021 müfredatı Bitirme Projesi II (YMU414) dersi kapsamında, normal öğrenciler için bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026, bütünlemeye kalan öğrenciler için ise danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi 10.01.2027 olarak belirlenmiştir.",
+        "2021 müfredatı Bitirme Projesi II dersi kapsamında bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026 olarak belirlenmiştir. Bütünlemeye kalan öğrencilerin danışmanlara bitirme ödevi kitapçıklarını teslim etmesi gereken son tarih ise 10.01.2027 tarihidir."
+      ]
+    },
+    {
+      "id": "m07",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2026-2027 eğitim-öğretim yılı Güz yarıyılında uluslararası lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 Cuma günü bitmektedir.",
+        "2026-2027 eğitim-öğretim yılı güz yarıyılında uluslararası lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 (Cuma) tarihinde bitmektedir.",
+        "2026-2027 eğitim-öğretim yılı Güz yarıyılında uluslararası önlisans ve lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 (Cuma) tarihinde bitmektedir.",
+        "2026-2027 eğitim-öğretim yılı güz yarıyılında uluslararası lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 (Cuma) tarihinde bitmektedir."
+      ]
+    },
+    {
+      "id": "e01",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2026 – 2027 Güz dönemi 2021 müfredatı Bitirme Projesi I (YMU401) dersi kapsamında, bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 06.11.2026 23:59'dur.",
+        "2026 – 2027 Güz dönemi 2021 müfredatı Bitirme Projesi I (YMU401) dersi kapsamında, bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 06.11.2026 23:59'dur.",
+        "2026 – 2027 Güz dönemi 2021 müfredatı Bitirme Projesi I (YMU401) dersi kapsamında, bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 06.11.2026 23:59'dur.",
+        "2026 - 2027 Güz dönemi 2021 müfredatı Bitirme Projesi I (YMU401) dersi kapsamında, bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 06.11.2026 23:59 olarak belirlenmiştir."
+      ]
+    },
+    {
+      "id": "e05",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2018 müfredatına tabi olan öğrenciler için 2026-2027 Güz döneminde birinci ara rapor tesliminin son tarihi 06.11.2026'dır.",
+        "2018 müfredatına tabi olan öğrenciler için 2026-2027 Güz dönemi bitirme projesi kapsamında, danışmanlara birinci ara rapor tesliminin son tarihi 06.11.2026 olarak belirlenmiştir.",
+        "2018 müfredatına tabi olan öğrenciler için Bitirme Projesi kapsamında, danışmanlara birinci ara rapor tesliminin son tarihi 06.11.2026'dır.",
+        "2018 müfredatına tabi olan öğrenciler için Bitirme Projesi kapsamında, danışmanlara birinci ara rapor tesliminin son tarihi 06.11.2026 olarak belirlenmiştir."
+      ]
+    },
+    {
+      "id": "e15",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2026-2027 Güz yarıyılında bütünleme sınav dönemi 25 Ocak 2027 tarihinde başlamakta ve 31 Ocak 2027 tarihinde sona ermektedir.",
+        "Fırat Üniversitesi 2026-2027 Güz yarıyılı bütünleme sınav dönemi 25 Ocak 2027 ile 31 Ocak 2027 tarihleri arasındadır.",
+        "2026-2027 Güz yarıyılı akademik takvimine göre Bütünleme Sınav Dönemi, Güz yarıyılı başlangıç 25 Ocak 2027 ve Güz yarıyılı bitiş 31 Ocak 2027 tarihleri arasındadır.",
+        "2026-2027 Güz yarıyılı bütünleme sınav dönemi 25 Ocak 2027 tarihinde başlamakta ve 31 Ocak 2027 tarihinde sona ermektedir."
+      ]
+    },
+    {
+      "id": "e20",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2026-2027 Güz eğitim-öğretim dönemi kapsamında Mühendislik Fakültesi stajı öğretim dönemi içinde yapılacaksa bir haftadaki staj iş günü sayısı 5 gündür.",
+        "Fırat Üniversitesi Mühendislik Fakültesi Staj Yönergesi kapsamında, öğretim dönemi içinde yapılacak stajlar için bir haftadaki staj iş günü sayısı 5 gündür. Staj yerinde cumartesi günleri de çalışılması durumunda staj gün sayısı 6 gün olabilir.",
+        "2026-2027 Güz eğitim-öğretim dönemi kapsamında staj öğretim dönemi içinde yapılacaksa, Mühendislik Fakültesi Staj Yönergesi'ne göre bir haftadaki staj iş günü sayısı 5 gündür.",
+        "2026-2027 Güz döneminde staj eğitim-öğretim dönemi içinde yapılacaksa bir haftadaki staj iş günü sayısı 5 gündür, ancak staj yerinde cumartesi günleri de çalışılması durumunda staj gün sayısı 6 gün olabilir."
+      ]
+    },
+    {
+      "id": "e27",
+      "statuses": [
+        "no_verified_answer",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": false,
+      "docsSame": false,
+      "answerTextSame": false,
+      "answers": [
+        null,
+        "2026-2027 Güz dönemindeki Mühendislik Fakültesi Bitirme Projesi Yönergesi'ne göre, bir öğrencinin bitirme projesi alabilmesi için bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir.",
+        "Mühendislik Fakültesi Bitirme Projesi Yönergesi'ne göre bitirme projesi alabilmek için öğrencinin bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir.",
+        "Mühendislik Fakültesi Bitirme Projesi Yönergesi'ne göre, bir öğrencinin bitirme projesi alabilmesi için bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir."
+      ]
+    },
+    {
+      "id": "e29",
+      "statuses": [
+        "no_verified_answer",
+        "no_verified_answer",
+        "no_verified_answer",
+        "no_verified_answer"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": true,
+      "answers": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "e35",
+      "statuses": [
+        "answered",
+        "answered",
+        "answered",
+        "answered"
+      ],
+      "statusSame": true,
+      "docsSame": true,
+      "answerTextSame": false,
+      "answers": [
+        "2021 müfredatı YMU401 Bitirme Projesi I dersi için 2026-2027 güz döneminde birinci ara rapor tesliminin son tarihi 01.01.2027 değil, 28.12.2026 tarihidir.",
+        "2021 müfredatı 2026-2027 Güz dönemi Bitirme Projesi–I dersi için birinci ara rapor tesliminin son tarihi 01.01.2027 değil, 28.12.2026 tarihidir.",
+        "2021 müfredatı ve Bitirme Projesi I (YMU401) dersi için 2026-2027 Güz döneminde öğrencilerin danışmanlara birinci ara rapor tesliminin son tarihi 28.12.2026 olarak belirlenmiştir; dolayısıyla bu tarih 01.01.2027 değildir.",
+        "2021 müfredatı YMU401 Bitirme Projesi I dersi için 2026-2027 güz döneminde öğrencilerin danışmanlara birinci ara rapor tesliminin son tarihi 01.01.2027 değil, 28.12.2026 tarihidir."
+      ]
+    }
+  ],
+  "summary": {
+    "statusSame": 9,
+    "docsSame": 9,
+    "answerTextSame": 2
+  },
+  "timingMs": {
+    "tam kosu, tum sorular (n=50)": {
+      "p50": 1670,
+      "p95": 10447,
+      "max": 10892
+    },
+    "tam kosu, modele gidenler (n=44)": {
+      "p50": 4360,
+      "p95": 10517,
+      "max": 10892
+    },
+    "tam kosu, modele gitmeyenler (n=6)": {
+      "p50": 82,
+      "p95": 88,
+      "max": 88
+    },
+    "tam kosu, yalnizca uretim (n=44)": {
+      "p50": 4276,
+      "p95": 10420,
+      "max": 10813
+    },
+    "tam kosu, yalnizca erisim (n=50)": {
+      "p50": 87,
+      "p95": 101,
+      "max": 141
+    },
+    "3 tekrar, tum (n=30)": {
+      "p50": 2509,
+      "p95": 11305,
+      "max": 15156
+    }
+  }
+}

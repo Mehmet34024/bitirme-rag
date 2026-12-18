@@ -1,0 +1,479 @@
+{
+  "set": "data/eval/tutarlilik-seti.json",
+  "today": "2026-12-16",
+  "complete": true,
+  "stoppedReason": null,
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "perQuestion": [
+        {
+          "id": "m04",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "modelOutput": {
+            "status": "insufficient",
+            "answer": "2021 müfredatı Bitirme Projesi II dersi için birinci ara rapor teslim tarihine ait bilgi kaynaklarda yer almamaktadır.",
+            "citations": []
+          },
+          "verification": null,
+          "llm": {
+            "latencyMs": 2514,
+            "inputTokens": 1833,
+            "outputTokens": 54
+          },
+          "retrievalMs": 107,
+          "totalMs": 2622
+        },
+        {
+          "id": "m06",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2021 müfredatı Bitirme Projesi II (YMU414) dersi kapsamında, normal öğrenciler için bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi 28.12.2026, bütünlemeye kalan öğrenciler için ise danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi 10.01.2027 olarak belirlenmiştir.",
+          "citations": [
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+              "verified": true
+            },
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Bütünlemeye kalan öğrencilerin danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 10.01.2027",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              },
+              {
+                "passage": "P3",
+                "quote": "Bütünlemeye kalan öğrencilerin danışmanlara bitirme ödevi kitapçıklarının teslimi son tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak BAŞARILI olan ve Güz Döneminde Bitirme Projesi–II dersini alan öğrenciler için Bitirme Projesi süreci: 10.01.2027",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "28.12.2026",
+                "supported": true
+              },
+              {
+                "value": "10.01.2027",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 1470,
+            "inputTokens": 1909,
+            "outputTokens": 336
+          },
+          "retrievalMs": 115,
+          "totalMs": 1591
+        },
+        {
+          "id": "m07",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 eğitim-öğretim yılı Güz yarıyılında uluslararası önlisans ve lisans öğrencilerinin kesin kayıtları 27 Kasım 2026 (Cuma) tarihinde bitmektedir.",
+          "citations": [
+            {
+              "documentId": "fu-akademik-takvim-2026-27",
+              "quote": "Uluslararası öğrencilerin kesin kayıtları (Önlisans ve lisans düzeyleri için): Güz yarıyılı başlangıç: 01 Temmuz 2026 (Çarş.); Güz yarıyılı bitiş: 27 Kasım 2026 (Cuma)",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Uluslararası öğrencilerin kesin kayıtları (Önlisans ve lisans düzeyleri için): Güz yarıyılı başlangıç: 01 Temmuz 2026 (Çarş.); Güz yarıyılı bitiş: 27 Kasım 2026 (Cuma)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "27 kasım 2026",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 2606,
+            "inputTokens": 1728,
+            "outputTokens": 163
+          },
+          "retrievalMs": 98,
+          "totalMs": 2707
+        },
+        {
+          "id": "e01",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026 – 2027 Güz dönemi 2021 müfredatı Bitirme Projesi I (YMU401) dersi kapsamında, bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi 06.11.2026 23:59'dur.",
+          "citations": [
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak KALAN ve/veya Güz Döneminde Bitirme Projesi–I dersini İLK DEFA alarak süreci yeniden başlayan öğrenciler için Bitirme Projesi süreci: 06.11.2026 23:59",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Bitirme ödevi öneri formunun danışmana teslim edilmesi son tarihi: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak KALAN ve/veya Güz Döneminde Bitirme Projesi–I dersini İLK DEFA alarak süreci yeniden başlayan öğrenciler için Bitirme Projesi süreci: 06.11.2026 23:59",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "06.11.2026",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              },
+              {
+                "value": "23",
+                "supported": true
+              },
+              {
+                "value": "59",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 11880,
+            "inputTokens": 2259,
+            "outputTokens": 219
+          },
+          "retrievalMs": 104,
+          "totalMs": 11985
+        },
+        {
+          "id": "e05",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2018 müfredatına tabi olan öğrenciler için Bitirme Projesi kapsamında, danışmanlara birinci ara rapor tesliminin son tarihi 06.11.2026'dır.",
+          "citations": [
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır.: 2018 MÜFREDATI Bu müfredata tabi olan öğrenciler için Bitirme Projesi süreci: 06.11.2026",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır.: 2018 MÜFREDATI Bu müfredata tabi olan öğrenciler için Bitirme Projesi süreci: 06.11.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "06.11.2026",
+                "supported": true
+              },
+              {
+                "value": "2018",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 2602,
+            "inputTokens": 1711,
+            "outputTokens": 178
+          },
+          "retrievalMs": 91,
+          "totalMs": 2693
+        },
+        {
+          "id": "e15",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz yarıyılı akademik takvimine göre Bütünleme Sınav Dönemi, Güz yarıyılı başlangıç 25 Ocak 2027 ve Güz yarıyılı bitiş 31 Ocak 2027 tarihleri arasındadır.",
+          "citations": [
+            {
+              "documentId": "fu-akademik-takvim-2026-27",
+              "quote": "Bütünleme Sınav Dönemi: Güz yarıyılı başlangıç: 25 Ocak 2027 (P.tesi); Güz yarıyılı bitiş: 31 Ocak 2027 (Pazar); Bahar yarıyılı başlangıç: 21 Haziran 2027 (P.tesi); Bahar yarıyılı bitiş: 27 Haziran 2027 (Pazar)",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P5",
+                "quote": "Bütünleme Sınav Dönemi: Güz yarıyılı başlangıç: 25 Ocak 2027 (P.tesi); Güz yarıyılı bitiş: 31 Ocak 2027 (Pazar); Bahar yarıyılı başlangıç: 21 Haziran 2027 (P.tesi); Bahar yarıyılı bitiş: 27 Haziran 2027 (Pazar)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "25 ocak 2027",
+                "supported": true
+              },
+              {
+                "value": "31 ocak 2027",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 3455,
+            "inputTokens": 1713,
+            "outputTokens": 210
+          },
+          "retrievalMs": 84,
+          "totalMs": 3540
+        },
+        {
+          "id": "e20",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz eğitim-öğretim dönemi kapsamında staj öğretim dönemi içinde yapılacaksa, Mühendislik Fakültesi Staj Yönergesi'ne göre bir haftadaki staj iş günü sayısı 5 gündür.",
+          "citations": [
+            {
+              "documentId": "mf-staj-yonergesi-guncel",
+              "quote": "(6) Bir haftadaki staj iş günü sayısı 5 gündür.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P3",
+                "quote": "(6) Bir haftadaki staj iş günü sayısı 5 gündür.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "5",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 7457,
+            "inputTokens": 2347,
+            "outputTokens": 119
+          },
+          "retrievalMs": 94,
+          "totalMs": 7552
+        },
+        {
+          "id": "e27",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Mühendislik Fakültesi Bitirme Projesi Yönergesi'ne göre bitirme projesi alabilmek için öğrencinin bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir.",
+          "citations": [
+            {
+              "documentId": "mf-bitirme-projesi-yonergesi",
+              "quote": "b) Bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P5",
+                "quote": "b) Bulunduğu yarıyılda veya bir sonraki yarıyılda mezun olabilecek durumda olması gerekir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "llm": {
+            "latencyMs": 5952,
+            "inputTokens": 1673,
+            "outputTokens": 121
+          },
+          "retrievalMs": 82,
+          "totalMs": 6034
+        },
+        {
+          "id": "e29",
+          "expected": "answered",
+          "got": "no_verified_answer",
+          "reason": "quote_verification_failed",
+          "behaviorOk": false,
+          "sourceOk": false,
+          "modelOutput": {
+            "status": "answered",
+            "answer": "S.S.S. (Staj Sıkça Sorulan Sorular) belgesine göre, staj yapacağınız kurumda en az 1 adet Yazılım/Bilgisayar Mühendisi yer almak zorundadır.",
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Staj yerimde Bilgisayar veya Yazılım Mühendisi yok fakat yazılım alanında çalışmalar yapılıyor. Staj yeri olarak orayı tercih edebilir miyim? Hayır! Staj yapacağınız kurumda en az 1 adet Yazılım/Bilgisayar Mühendisi yer almak zorunda."
+              }
+            ]
+          },
+          "verification": {
+            "ok": false,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Staj yerimde Bilgisayar veya Yazılım Mühendisi yok fakat yazılım alanında çalışmalar yapılıyor. Staj yeri olarak orayı tercih edebilir miyim? Hayır! Staj yapacağınız kurumda en az 1 adet Yazılım/Bilgisayar Mühendisi yer almak zorunda.",
+                "verified": false,
+                "reason": "alıntı pasajda geçmiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "1",
+                "supported": false
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 1331,
+            "inputTokens": 1737,
+            "outputTokens": 160
+          },
+          "retrievalMs": 91,
+          "totalMs": 1422
+        },
+        {
+          "id": "e35",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2021 müfredatı ve Bitirme Projesi I (YMU401) dersi için 2026-2027 Güz döneminde öğrencilerin danışmanlara birinci ara rapor tesliminin son tarihi 28.12.2026 olarak belirlenmiştir; dolayısıyla bu tarih 01.01.2027 değildir.",
+          "citations": [
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır.: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak KALAN ve/veya Güz Döneminde Bitirme Projesi–I dersini İLK DEFA alarak süreci yeniden başlayan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi: Bitirme projesi ara raporunu bu tarihe kadar teslim etmeyen öğrenciler sonradan hazırlasalar bile kabul edilmeyecektir ve bu dersten kalmış sayılacaktır.: 2021 MÜFREDATI Bahar Döneminde Bitirme Projesi–I dersini ilk defa alarak KALAN ve/veya Güz Döneminde Bitirme Projesi–I dersini İLK DEFA alarak süreci yeniden başlayan öğrenciler için Bitirme Projesi süreci: 28.12.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "28.12.2026",
+                "supported": true
+              },
+              {
+                "value": "01.01.2027",
+                "supported": true
+              },
+              {
+                "value": "2021",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 3606,
+            "inputTokens": 1879,
+            "outputTokens": 259
+          },
+          "retrievalMs": 128,
+          "totalMs": 3735
+        }
+      ],
+      "done": "10/10",
+      "behavior": "9/10",
+      "sourceMatch": "8/9",
+      "quoteRejected": 1,
+      "errors": 0,
+      "avgGenerationMs": 4287,
+      "llmCalls": 10,
+      "inputTokens": 18789,
+      "outputTokens": 1819
+    }
+  ]
+}

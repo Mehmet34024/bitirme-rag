@@ -1,0 +1,75 @@
+{
+  "_aciklama": "Takvim tablolarından elle doğrulanmış kayıtlar (14.12.2026). Pilot seçim mantığı ve değerlendirme setinin altın etiketleri için kullanılır. Sütun eşlemesi: 2021 müfredatında Bitirme I'i o dönem alan/yeniden başlayan = YMU401; Bitirme I'i önceki dönem geçip Bitirme II alan = YMU414; 2018 müfredatı tek sütun.",
+  "records": [
+    {
+      "id": "guz2627-2021-ymu401-ara1",
+      "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+      "event": "birinci_ara_rapor",
+      "academicYear": "2026-2027", "term": "guz",
+      "curriculum": "2021", "course": "YMU401",
+      "date": "2026-12-28",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi · sütun: 2021 müfredatı, Bitirme Projesi I'i ilk defa alan / yeniden başlayan",
+      "quote": "28.12.2026"
+    },
+    {
+      "id": "guz2627-2021-ymu414-ara2",
+      "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+      "event": "ikinci_ara_rapor",
+      "academicYear": "2026-2027", "term": "guz",
+      "curriculum": "2021", "course": "YMU414",
+      "date": "2026-11-06",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara ikinci ara rapor tesliminin son tarihi · sütun: 2021 müfredatı, Bahar'da Bitirme Projesi I'den başarılı olup Güz'de Bitirme Projesi II alan",
+      "quote": "06.11.2026"
+    },
+    {
+      "id": "guz2627-2021-ymu414-kitapcik",
+      "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+      "event": "kitapcik_teslim",
+      "academicYear": "2026-2027", "term": "guz",
+      "curriculum": "2021", "course": "YMU414",
+      "date": "2026-12-28",
+      "section": "Tablo satırı: Bitirme ödevi kitapçıklarının danışmanlara son teslim tarihi · sütun: 2021 müfredatı, Bitirme Projesi II alan",
+      "quote": "28.12.2026"
+    },
+    {
+      "id": "guz2627-2018-ara1",
+      "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+      "event": "birinci_ara_rapor",
+      "academicYear": "2026-2027", "term": "guz",
+      "curriculum": "2018", "course": null,
+      "date": "2026-11-06",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi · sütun: 2018 müfredatı",
+      "quote": "06.11.2026"
+    },
+    {
+      "id": "bahar2526-2021-ymu401-ara1",
+      "documentId": "yazmf-2025-26-bahar-bitirme-duyurusu",
+      "event": "birinci_ara_rapor",
+      "academicYear": "2025-2026", "term": "bahar",
+      "curriculum": "2021", "course": "YMU401",
+      "date": "2026-06-08",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi · sütun: 2021 müfredatı, Güz'de Bitirme Projesi I'i ilk defa alıp kalan ve/veya Bahar'da ilk defa alıp süreci yeniden başlayan",
+      "quote": "08.06.2026"
+    },
+    {
+      "id": "bahar2526-2021-ymu414-ara2",
+      "documentId": "yazmf-2025-26-bahar-bitirme-duyurusu",
+      "event": "ikinci_ara_rapor",
+      "academicYear": "2025-2026", "term": "bahar",
+      "curriculum": "2021", "course": "YMU414",
+      "date": "2026-04-10",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara ikinci ara rapor tesliminin son tarihi · sütun: 2021 müfredatı, Güz'de Bitirme Projesi I'den başarılı olup Bahar'da Bitirme Projesi II alan",
+      "quote": "10.04.2026"
+    },
+    {
+      "id": "bahar2526-2018-ara1",
+      "documentId": "yazmf-2025-26-bahar-bitirme-duyurusu",
+      "event": "birinci_ara_rapor",
+      "academicYear": "2025-2026", "term": "bahar",
+      "curriculum": "2018", "course": null,
+      "date": "2026-04-10",
+      "section": "Tablo satırı: Öğrencilerinin danışmanlara birinci ara rapor tesliminin son tarihi · sütun: 2018 müfredatı",
+      "quote": "10.04.2026"
+    }
+  ]
+}

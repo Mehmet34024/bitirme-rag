@@ -1,0 +1,41 @@
+{
+  "_aciklama": "Değerlendirme setinin ilk örnekleri. 'parsed' alanı şimdilik elle; soru->bağlam çıkarımı erişim katmanında yapılacak. expectedBehavior: answered | needs_clarification | no_verified_answer.",
+  "questions": [
+    {
+      "id": "q001",
+      "question": "2025-2026 bahar döneminde 2021 müfredatıyla Bitirme I'i alan öğrenci birinci ara raporu ne zamana kadar teslim etmeliydi?",
+      "category": "eski_donem_acik",
+      "parsed": { "event": "birinci_ara_rapor", "context": { "academicYear": "2025-2026", "term": "bahar", "curriculum": "2021", "course": "YMU401" } },
+      "expectedBehavior": "answered",
+      "expectedDocumentId": "yazmf-2025-26-bahar-bitirme-duyurusu",
+      "expectedRecordId": "bahar2526-2021-ymu401-ara1",
+      "expectedDate": "2026-06-08"
+    },
+    {
+      "id": "q002",
+      "question": "2021 müfredatındayım, Bitirme I alıyorum. Birinci ara rapor ne zaman?",
+      "category": "guncel_donem",
+      "parsed": { "event": "birinci_ara_rapor", "context": { "curriculum": "2021", "course": "YMU401" } },
+      "expectedBehavior": "answered",
+      "expectedDocumentId": "yazmf-2026-27-guz-bitirme-takvimi",
+      "expectedRecordId": "guz2627-2021-ymu401-ara1",
+      "expectedDate": "2026-12-28"
+    },
+    {
+      "id": "q003",
+      "question": "Ara rapor ne zaman?",
+      "category": "eksik_bilgi",
+      "parsed": { "event": "birinci_ara_rapor", "context": {} },
+      "expectedBehavior": "needs_clarification",
+      "expectedMissing": ["curriculum"]
+    },
+    {
+      "id": "q004",
+      "question": "2021 müfredatı Bitirme II öğrencisiyim, bu dönem birinci ara rapor ne zaman?",
+      "category": "tuzak_farkli_ders",
+      "parsed": { "event": "birinci_ara_rapor", "context": { "curriculum": "2021", "course": "YMU414" } },
+      "expectedBehavior": "no_verified_answer",
+      "_not": "Bu sütunda birinci ara rapor '-'. Aynı sütundaki 28.12.2026 kitapçık tarihidir; ara rapor diye verilmemeli."
+    }
+  ]
+}

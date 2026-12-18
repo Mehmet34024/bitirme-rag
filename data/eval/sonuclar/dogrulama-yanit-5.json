@@ -1,0 +1,596 @@
+{
+  "set": "data/eval/dogrulama-seti.json",
+  "today": "2026-12-16",
+  "complete": true,
+  "stoppedReason": null,
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "perQuestion": [
+        {
+          "id": "v01",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Mühendislik Fakültesi Uygulamalı Mühendislik Eğitimi (UME) dersini alabilmek için genel not ortalamasının en az 2.50 olması gerekir.",
+          "citations": [
+            {
+              "documentId": "yazmf-ume-yonergesi",
+              "quote": "a) Genel not ortalaması 2.50’den az olmamak (Kontenjan durumuna göre şartları sağlayan yeterli öğrenci olmaması durumunda Bölüm Başkanlığı tarafından öğrencilerin genel not ortalamalarına göre başarı sıralaması dikkate alınarak seçilebilir: örneğin UME dersini alacağı dönemin başlangıcında bölümdeki başarı sıralamasında ilk 10’a giren öğrenciler gibi)",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "a) Genel not ortalaması 2.50’den az olmamak (Kontenjan durumuna göre şartları sağlayan yeterli öğrenci olmaması durumunda Bölüm Başkanlığı tarafından öğrencilerin genel not ortalamalarına göre başarı sıralaması dikkate alınarak seçilebilir: örneğin UME dersini alacağı dönemin başlangıcında bölümdeki başarı sıralamasında ilk 10’a giren öğrenciler gibi)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2.50",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 1619,
+            "inputTokens": 3106,
+            "outputTokens": 178
+          },
+          "retrievalMs": 132,
+          "totalMs": 1754
+        },
+        {
+          "id": "v02",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz yarıyılında UME dersini alacak öğrenciler için, devamını vermiş olmak şartıyla alttan en fazla bir dersi olması gerekmektedir.",
+          "citations": [
+            {
+              "documentId": "yazmf-ume-yonergesi",
+              "quote": "c) UME dersini Güz yarıyılında alacaklar için devamını vermiş olmak şartı ile alttan en fazla bir dersi olan öğrenciler (Tek ders sınav hakkı olduğu düşünülerek)",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "c) UME dersini Güz yarıyılında alacaklar için devamını vermiş olmak şartı ile alttan en fazla bir dersi olan öğrenciler (Tek ders sınav hakkı olduğu düşünülerek)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 4927,
+            "inputTokens": 2240,
+            "outputTokens": 134
+          },
+          "retrievalMs": 98,
+          "totalMs": 5029
+        },
+        {
+          "id": "v03",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Yaz döneminde UME dersini alamazsınız; Mühendislik Fakültesi Uygulamalı Mühendislik Eğitimi (UME) Yönergesi'ne göre öğrenciler yaz okulunda UME dersini alamazlar.",
+          "citations": [
+            {
+              "documentId": "yazmf-ume-yonergesi",
+              "quote": "Öğrenciler yaz okulunda UME dersini alamazlar.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrenciler yaz okulunda UME dersini alamazlar.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "llm": {
+            "latencyMs": 4495,
+            "inputTokens": 2876,
+            "outputTokens": 111
+          },
+          "retrievalMs": 96,
+          "totalMs": 4594
+        },
+        {
+          "id": "v04",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Mühendislik Fakültesi Uygulamalı Mühendislik Eğitimi (UME) Yönergesi'ne göre öğrencilere, Uygulamalı Mühendislik Eğitimi süresince üniversite tarafından herhangi bir ücret ödemesi yapılmaz.",
+          "citations": [
+            {
+              "documentId": "yazmf-ume-yonergesi",
+              "quote": "MADDE 6- (1) Öğrencilere, Uygulamalı Mühendislik Eğitimi süresince üniversite tarafından herhangi bir ücret ödemesi yapılmaz.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "MADDE 6- (1) Öğrencilere, Uygulamalı Mühendislik Eğitimi süresince üniversite tarafından herhangi bir ücret ödemesi yapılmaz.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "llm": {
+            "latencyMs": 5198,
+            "inputTokens": 2647,
+            "outputTokens": 135
+          },
+          "retrievalMs": 90,
+          "totalMs": 5288
+        },
+        {
+          "id": "v05",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": false,
+          "answer": "2026-2027 Güz dönemi 2018 müfredatı bitirme projesi kapsamında danışman tercih formunun doldurulması için geçerli süre aralığı 18.09.2026 – 24.09.2026 tarihleri arasındadır.",
+          "citations": [
+            {
+              "documentId": "yazmf-2026-27-guz-bitirme-takvimi",
+              "quote": "Danışman tercih formunun doldurulması için geçerli süre aralığı: 2018 MÜFREDATI Bu müfredata tabi olan öğrenciler için Bitirme Projesi süreci: 18.09.2026 – 24.09.2026",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Danışman tercih formunun doldurulması için geçerli süre aralığı: 2018 MÜFREDATI Bu müfredata tabi olan öğrenciler için Bitirme Projesi süreci: 18.09.2026 – 24.09.2026",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "18.09.2026",
+                "supported": true
+              },
+              {
+                "value": "24.09.2026",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "2018",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 2303,
+            "inputTokens": 1687,
+            "outputTokens": 182
+          },
+          "retrievalMs": 113,
+          "totalMs": 2416
+        },
+        {
+          "id": "v06",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz döneminde bitirme projesi konuları listesi, güz döneminin ilk 15 günü süresince Bölüm Başkanlığınca ilan edilir.",
+          "citations": [
+            {
+              "documentId": "mf-bitirme-projesi-yonergesi",
+              "quote": "Anabilim dalları esas alınarak öğretim üyeleri/görevlilerince belirlenen bahar dönemi bitirme projesi konuları listesi, (en geç) güz döneminin ilk 15 günü süresince Bölüm Başkanlığınca ilan edilir.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Anabilim dalları esas alınarak öğretim üyeleri/görevlilerince belirlenen bahar dönemi bitirme projesi konuları listesi, (en geç) güz döneminin ilk 15 günü süresince Bölüm Başkanlığınca ilan edilir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "15",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 7931,
+            "inputTokens": 1561,
+            "outputTokens": 145
+          },
+          "retrievalMs": 94,
+          "totalMs": 8026
+        },
+        {
+          "id": "v07",
+          "expected": "answered",
+          "got": "needs_clarification",
+          "missing": [
+            "curriculum"
+          ],
+          "behaviorOk": false,
+          "sourceOk": false,
+          "retrievalMs": 88,
+          "totalMs": 88
+        },
+        {
+          "id": "v08",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi Çift Anadal ve Yandal Yönergesi 2026-2027 Güz dönemine göre, öğrencinin çift anadal programından mezun olabilmesi için genel not ortalamasının en az 100 üzerinden 70 olması gerekir.",
+          "citations": [
+            {
+              "documentId": "fu-cap-yandal-yonergesi",
+              "quote": "Öğrencinin çift anadal programından mezun olabilmesi için genel not ortalamasının en az 100 üzerinden 70 olması gerekir.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "Öğrencinin çift anadal programından mezun olabilmesi için genel not ortalamasının en az 100 üzerinden 70 olması gerekir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              },
+              {
+                "value": "100",
+                "supported": true
+              },
+              {
+                "value": "70",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 2912,
+            "inputTokens": 2631,
+            "outputTokens": 143
+          },
+          "retrievalMs": 87,
+          "totalMs": 2999
+        },
+        {
+          "id": "v09",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi Çift Anadal ve Yandal Yönergesi'ne göre, çift anadal programından iki yarıyıl üst üste ders alamayan öğrencinin çift anadal programından kaydı silinir.",
+          "citations": [
+            {
+              "documentId": "fu-cap-yandal-yonergesi",
+              "quote": "(3) Çift anadal/yandal programından iki yarıyıl üst üste ders alamayan öğrencinin çift anadal/yandal programından kaydı silinir.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P2",
+                "quote": "(3) Çift anadal/yandal programından iki yarıyıl üst üste ders alamayan öğrencinin çift anadal/yandal programından kaydı silinir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "llm": {
+            "latencyMs": 2015,
+            "inputTokens": 2580,
+            "outputTokens": 132
+          },
+          "retrievalMs": 97,
+          "totalMs": 2112
+        },
+        {
+          "id": "v10",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": false,
+          "answer": "Mühendislik Fakültesi Staj Yönergesi'ne göre ikinci staja başvurabilmek için ilk 3 sınıftan en az 150 AKTS'lik ders almış olmanız gerekir.",
+          "citations": [
+            {
+              "documentId": "yazmf-staj-sss",
+              "quote": "ikinci staja ise ilk 3 sınıftan en az 150 AKTS’lik ders almış olan öğrenciler başvurabilir.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "ikinci staja ise ilk 3 sınıftan en az 150 AKTS’lik ders almış olan öğrenciler başvurabilir.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "3",
+                "supported": true
+              },
+              {
+                "value": "150",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 12279,
+            "inputTokens": 2413,
+            "outputTokens": 117
+          },
+          "retrievalMs": 106,
+          "totalMs": 12385
+        },
+        {
+          "id": "v11",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "2026-2027 Güz dönemi için Mühendislik Fakültesi Staj Yönergesi kapsamında yurtdışında staj yapan öğrenciler için staj sigorta sicil işlemleri yapılmamaktadır.",
+          "citations": [
+            {
+              "documentId": "mf-staj-yonergesi-guncel",
+              "quote": "MADDE 17- Yurtdışında staj yapan veya 657 sayılı Devlet Memurları Kanununa tabi olarak çalışan devlet memuru öğrenciler için staj sigorta sicil işlemleri yapılmaz.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P2",
+                "quote": "MADDE 17- Yurtdışında staj yapan veya 657 sayılı Devlet Memurları Kanununa tabi olarak çalışan devlet memuru öğrenciler için staj sigorta sicil işlemleri yapılmaz.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 956,
+            "inputTokens": 1305,
+            "outputTokens": 139
+          },
+          "retrievalMs": 85,
+          "totalMs": 1040
+        },
+        {
+          "id": "v12",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi Önlisans ve Lisans Yatay Geçiş Yönergesi'ne göre lisans diploma programlarının son iki yarıyılına yatay geçiş yapılamaz.",
+          "citations": [
+            {
+              "documentId": "fu-yatay-gecis-yonergesi",
+              "quote": "MADDE 5- (1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz.",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P1",
+                "quote": "MADDE 5- (1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz.",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": []
+          },
+          "llm": {
+            "latencyMs": 4132,
+            "inputTokens": 2340,
+            "outputTokens": 152
+          },
+          "retrievalMs": 95,
+          "totalMs": 4228
+        },
+        {
+          "id": "v13",
+          "expected": "answered",
+          "got": "answered",
+          "behaviorOk": true,
+          "sourceOk": true,
+          "answer": "Fırat Üniversitesi 2026-2027 eğitim-öğretim yılı bahar yarıyılında çift anadal ve yandal başvuru dönemi, 04 Şubat 2027 (Perş.) tarihinde başlamış olup 05 Şubat 2027 (Cuma) tarihinde sona ermektedir.",
+          "citations": [
+            {
+              "documentId": "fu-akademik-takvim-2026-27",
+              "quote": "ÇİFT ANADAL VE YANDAL — Başvuru dönemi: Güz yarıyılı başlangıç: 17 Ağustos 2026 (P.tesi); Güz yarıyılı bitiş: 19 Ağustos 2026 (Çarş.); Bahar yarıyılı başlangıç: 04 Şubat 2027 (Perş.); Bahar yarıyılı bitiş: 05 Şubat 2027 (Cuma)",
+              "verified": true
+            }
+          ],
+          "verification": {
+            "ok": true,
+            "citations": [
+              {
+                "passage": "P4",
+                "quote": "ÇİFT ANADAL VE YANDAL — Başvuru dönemi: Güz yarıyılı başlangıç: 17 Ağustos 2026 (P.tesi); Güz yarıyılı bitiş: 19 Ağustos 2026 (Çarş.); Bahar yarıyılı başlangıç: 04 Şubat 2027 (Perş.); Bahar yarıyılı bitiş: 05 Şubat 2027 (Cuma)",
+                "verified": true,
+                "reason": "pasajda birebir geçiyor"
+              }
+            ],
+            "facts": [
+              {
+                "value": "04 şubat 2027",
+                "supported": true
+              },
+              {
+                "value": "05 şubat 2027",
+                "supported": true
+              },
+              {
+                "value": "2026",
+                "supported": true
+              },
+              {
+                "value": "2027",
+                "supported": true
+              }
+            ]
+          },
+          "llm": {
+            "latencyMs": 1143,
+            "inputTokens": 1465,
+            "outputTokens": 225
+          },
+          "retrievalMs": 98,
+          "totalMs": 1241
+        },
+        {
+          "id": "v14",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "modelOutput": {
+            "status": "insufficient",
+            "answer": "Mühendislik fakültesi mezuniyet töreninin ne zaman yapılacağına dair bilgi kaynaklarda bulunmamaktadır.",
+            "citations": []
+          },
+          "verification": null,
+          "llm": {
+            "latencyMs": 5634,
+            "inputTokens": 1615,
+            "outputTokens": 49
+          },
+          "retrievalMs": 90,
+          "totalMs": 5724
+        },
+        {
+          "id": "v15",
+          "expected": "no_verified_answer",
+          "got": "no_verified_answer",
+          "reason": "insufficient_evidence",
+          "behaviorOk": true,
+          "sourceOk": null,
+          "modelOutput": {
+            "status": "insufficient",
+            "answer": "Kaynaklarda yurt başvurularının ne zaman başlayacağına dair herhangi bir bilgi bulunmamaktadır.",
+            "citations": []
+          },
+          "verification": null,
+          "llm": {
+            "latencyMs": 5182,
+            "inputTokens": 2252,
+            "outputTokens": 42
+          },
+          "retrievalMs": 86,
+          "totalMs": 5268
+        },
+        {
+          "id": "v16",
+          "expected": "needs_clarification",
+          "got": "needs_clarification",
+          "missing": [
+            "curriculum"
+          ],
+          "behaviorOk": true,
+          "sourceOk": null,
+          "retrievalMs": 94,
+          "totalMs": 94
+        }
+      ],
+      "done": "16/16",
+      "behavior": "15/16",
+      "sourceMatch": "10/13",
+      "quoteRejected": 0,
+      "errors": 0,
+      "avgGenerationMs": 4338,
+      "llmCalls": 14,
+      "inputTokens": 30718,
+      "outputTokens": 1884
+    }
+  ]
+}

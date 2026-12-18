@@ -1,0 +1,1036 @@
+{
+  "set": "data/eval/dogrulama-seti.json",
+  "today": "2026-12-16",
+  "k": 3,
+  "minEvidence": 0.5,
+  "configs": [
+    {
+      "config": "vektör (filtresiz)",
+      "recallAt3": 1,
+      "found": 13,
+      "judged": 13,
+      "leaks": 0,
+      "leakable": 0,
+      "avgMs": 87.4375,
+      "perQuestion": [
+        {
+          "id": "v01",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7401027965668198,
+          "status": "answered"
+        },
+        {
+          "id": "v02",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#210 yazmf-ume-yonergesi",
+            "#211 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6815533960907297,
+          "status": "answered"
+        },
+        {
+          "id": "v03",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#210 yazmf-ume-yonergesi",
+            "#211 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6918623147670817,
+          "status": "answered"
+        },
+        {
+          "id": "v04",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#212 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi",
+            "#214 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7241597925854102,
+          "status": "answered"
+        },
+        {
+          "id": "v05",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#146 mf-bitirme-projesi-yonergesi",
+            "#151 mf-bitirme-projesi-yonergesi",
+            "#8 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7125029057257602,
+          "status": "answered"
+        },
+        {
+          "id": "v06",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#153 mf-bitirme-projesi-yonergesi",
+            "#64 yazmf-2025-26-bahar-bitirme-duyurusu"
+          ],
+          "topCos": 0.7074311768681077,
+          "status": "answered"
+        },
+        {
+          "id": "v07",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#154 mf-bitirme-projesi-yonergesi",
+            "#151 mf-bitirme-projesi-yonergesi",
+            "#153 mf-bitirme-projesi-yonergesi"
+          ],
+          "topCos": 0.6498285592215446,
+          "status": "answered"
+        },
+        {
+          "id": "v08",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#277 fu-cap-yandal-yonergesi",
+            "#276 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7970316652024583,
+          "status": "answered"
+        },
+        {
+          "id": "v09",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#281 fu-cap-yandal-yonergesi",
+            "#285 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.6828237147052464,
+          "status": "answered"
+        },
+        {
+          "id": "v10",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#72 yazmf-staj-sss",
+            "#271 fu-cap-yandal-yonergesi",
+            "#190 mf-staj-yonergesi-2021"
+          ],
+          "topCos": 0.7575819943895234,
+          "status": "answered"
+        },
+        {
+          "id": "v11",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#201 mf-staj-yonergesi-2021",
+            "#178 mf-staj-yonergesi-guncel",
+            "#199 mf-staj-yonergesi-2021"
+          ],
+          "topCos": 0.6920906350775016,
+          "status": "answered"
+        },
+        {
+          "id": "v12",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#241 fu-yatay-gecis-yonergesi",
+            "#242 fu-yatay-gecis-yonergesi",
+            "#89 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7295872182884279,
+          "status": "answered"
+        },
+        {
+          "id": "v13",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#404 fu-akademik-takvim-2026-27-ilk",
+            "#343 fu-akademik-takvim-2026-27",
+            "#342 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.6771993885991812,
+          "status": "answered"
+        },
+        {
+          "id": "v14",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#226 yazmf-ume-yonergesi",
+            "#189 mf-staj-yonergesi-2021",
+            "#37 yazmf-2025-26-bahar-bitirme-duyurusu"
+          ],
+          "topCos": 0.5763038386665467,
+          "status": "answered"
+        },
+        {
+          "id": "v15",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#321 fu-akademik-takvim-2026-27",
+            "#445 fu-akademik-takvim-2025-26",
+            "#328 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.5344632632651602,
+          "status": "answered"
+        },
+        {
+          "id": "v16",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#52 yazmf-2025-26-bahar-bitirme-duyurusu",
+            "#53 yazmf-2025-26-bahar-bitirme-duyurusu",
+            "#63 yazmf-2025-26-bahar-bitirme-duyurusu"
+          ],
+          "topCos": 0.6754190147922267,
+          "status": "needs_clarification"
+        }
+      ]
+    },
+    {
+      "config": "anahtar (filtresiz)",
+      "recallAt3": 0.6153846153846154,
+      "found": 8,
+      "judged": 13,
+      "leaks": 0,
+      "leakable": 0,
+      "avgMs": 82.375,
+      "perQuestion": [
+        {
+          "id": "v01",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#123 fu-lisans-egitim-ogretim-yonetmeligi",
+            "#211 yazmf-ume-yonergesi",
+            "#122 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7401027965668198,
+          "status": "answered"
+        },
+        {
+          "id": "v02",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#496 yazmf-ara-sinav-2026-27-guz",
+            "#488 yazmf-ara-sinav-2026-27-guz"
+          ],
+          "topCos": 0.6815533960907297,
+          "status": "answered"
+        },
+        {
+          "id": "v03",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#73 yazmf-staj-sss",
+            "#72 yazmf-staj-sss",
+            "#210 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6918623147670817,
+          "status": "answered"
+        },
+        {
+          "id": "v04",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#77 yazmf-staj-sss",
+            "#212 yazmf-ume-yonergesi",
+            "#132 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7241597925854102,
+          "status": "answered"
+        },
+        {
+          "id": "v05",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#10 yazmf-2026-27-guz-bitirme-takvimi",
+            "#12 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7125029057257602,
+          "status": "answered"
+        },
+        {
+          "id": "v06",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#12 yazmf-2026-27-guz-bitirme-takvimi",
+            "#46 yazmf-2025-26-bahar-bitirme-duyurusu"
+          ],
+          "topCos": 0.7074311768681077,
+          "status": "answered"
+        },
+        {
+          "id": "v07",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#24 yazmf-2026-27-guz-bitirme-takvimi",
+            "#58 yazmf-2025-26-bahar-bitirme-duyurusu",
+            "#32 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6498285592215446,
+          "status": "answered"
+        },
+        {
+          "id": "v08",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#277 fu-cap-yandal-yonergesi",
+            "#276 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7970316652024583,
+          "status": "answered"
+        },
+        {
+          "id": "v09",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#285 fu-cap-yandal-yonergesi",
+            "#282 fu-cap-yandal-yonergesi",
+            "#280 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.6828237147052464,
+          "status": "answered"
+        },
+        {
+          "id": "v10",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#72 yazmf-staj-sss",
+            "#163 mf-staj-yonergesi-guncel",
+            "#186 mf-staj-yonergesi-2021"
+          ],
+          "topCos": 0.7575819943895234,
+          "status": "answered"
+        },
+        {
+          "id": "v11",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#257 fu-yatay-gecis-yonergesi",
+            "#258 fu-yatay-gecis-yonergesi",
+            "#254 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.6920906350775016,
+          "status": "answered"
+        },
+        {
+          "id": "v12",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#261 fu-yatay-gecis-yonergesi",
+            "#241 fu-yatay-gecis-yonergesi",
+            "#249 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.7295872182884279,
+          "status": "answered"
+        },
+        {
+          "id": "v13",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#344 fu-akademik-takvim-2026-27",
+            "#346 fu-akademik-takvim-2026-27",
+            "#405 fu-akademik-takvim-2026-27-ilk"
+          ],
+          "topCos": 0.6771993885991812,
+          "status": "answered"
+        },
+        {
+          "id": "v14",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#230 yazmf-ume-yonergesi",
+            "#233 yazmf-ume-yonergesi",
+            "#228 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.5763038386665467,
+          "status": "answered"
+        },
+        {
+          "id": "v15",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#257 fu-yatay-gecis-yonergesi",
+            "#258 fu-yatay-gecis-yonergesi",
+            "#255 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.5344632632651602,
+          "status": "answered"
+        },
+        {
+          "id": "v16",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#18 yazmf-2026-27-guz-bitirme-takvimi",
+            "#52 yazmf-2025-26-bahar-bitirme-duyurusu",
+            "#62 yazmf-2025-26-bahar-bitirme-duyurusu"
+          ],
+          "topCos": 0.6754190147922267,
+          "status": "answered"
+        }
+      ]
+    },
+    {
+      "config": "vektör + filtre",
+      "recallAt3": 1,
+      "found": 13,
+      "judged": 13,
+      "leaks": 0,
+      "leakable": 0,
+      "avgMs": 83.5,
+      "perQuestion": [
+        {
+          "id": "v01",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7401027965668198,
+          "status": "answered"
+        },
+        {
+          "id": "v02",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#210 yazmf-ume-yonergesi",
+            "#211 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6815533960907297,
+          "status": "answered"
+        },
+        {
+          "id": "v03",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#210 yazmf-ume-yonergesi",
+            "#211 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6918623147670817,
+          "status": "answered"
+        },
+        {
+          "id": "v04",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#212 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi",
+            "#214 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7241597925854102,
+          "status": "answered"
+        },
+        {
+          "id": "v05",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#146 mf-bitirme-projesi-yonergesi",
+            "#151 mf-bitirme-projesi-yonergesi",
+            "#8 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7125029057257602,
+          "status": "answered"
+        },
+        {
+          "id": "v06",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#153 mf-bitirme-projesi-yonergesi",
+            "#149 mf-bitirme-projesi-yonergesi"
+          ],
+          "topCos": 0.7074311768681077,
+          "status": "answered"
+        },
+        {
+          "id": "v07",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#154 mf-bitirme-projesi-yonergesi",
+            "#151 mf-bitirme-projesi-yonergesi",
+            "#153 mf-bitirme-projesi-yonergesi"
+          ],
+          "topCos": 0.6498285592215446,
+          "status": "answered"
+        },
+        {
+          "id": "v08",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#277 fu-cap-yandal-yonergesi",
+            "#276 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7970316652024583,
+          "status": "answered"
+        },
+        {
+          "id": "v09",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#281 fu-cap-yandal-yonergesi",
+            "#285 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.6828237147052464,
+          "status": "answered"
+        },
+        {
+          "id": "v10",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#72 yazmf-staj-sss",
+            "#271 fu-cap-yandal-yonergesi",
+            "#167 mf-staj-yonergesi-guncel"
+          ],
+          "topCos": 0.7575819943895234,
+          "status": "answered"
+        },
+        {
+          "id": "v11",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#178 mf-staj-yonergesi-guncel",
+            "#176 mf-staj-yonergesi-guncel",
+            "#76 yazmf-staj-sss"
+          ],
+          "topCos": 0.6896972553659947,
+          "status": "answered"
+        },
+        {
+          "id": "v12",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#241 fu-yatay-gecis-yonergesi",
+            "#242 fu-yatay-gecis-yonergesi",
+            "#89 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7295872182884279,
+          "status": "answered"
+        },
+        {
+          "id": "v13",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#343 fu-akademik-takvim-2026-27",
+            "#342 fu-akademik-takvim-2026-27",
+            "#345 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.67431420224564,
+          "status": "answered"
+        },
+        {
+          "id": "v14",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#226 yazmf-ume-yonergesi",
+            "#166 mf-staj-yonergesi-guncel",
+            "#210 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.5763038386665467,
+          "status": "answered"
+        },
+        {
+          "id": "v15",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#321 fu-akademik-takvim-2026-27",
+            "#328 fu-akademik-takvim-2026-27",
+            "#343 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.5344632632651602,
+          "status": "answered"
+        },
+        {
+          "id": "v16",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#19 yazmf-2026-27-guz-bitirme-takvimi",
+            "#18 yazmf-2026-27-guz-bitirme-takvimi",
+            "#29 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6668743690846101,
+          "status": "needs_clarification"
+        }
+      ]
+    },
+    {
+      "config": "anahtar + filtre",
+      "recallAt3": 0.6923076923076923,
+      "found": 9,
+      "judged": 13,
+      "leaks": 0,
+      "leakable": 0,
+      "avgMs": 85.6875,
+      "perQuestion": [
+        {
+          "id": "v01",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#123 fu-lisans-egitim-ogretim-yonetmeligi",
+            "#211 yazmf-ume-yonergesi",
+            "#122 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7401027965668198,
+          "status": "answered"
+        },
+        {
+          "id": "v02",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#496 yazmf-ara-sinav-2026-27-guz",
+            "#488 yazmf-ara-sinav-2026-27-guz"
+          ],
+          "topCos": 0.6815533960907297,
+          "status": "answered"
+        },
+        {
+          "id": "v03",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#73 yazmf-staj-sss",
+            "#72 yazmf-staj-sss",
+            "#210 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6918623147670817,
+          "status": "answered"
+        },
+        {
+          "id": "v04",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#77 yazmf-staj-sss",
+            "#212 yazmf-ume-yonergesi",
+            "#132 fu-lisans-egitim-ogretim-yonetmeligi"
+          ],
+          "topCos": 0.7241597925854102,
+          "status": "answered"
+        },
+        {
+          "id": "v05",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#10 yazmf-2026-27-guz-bitirme-takvimi",
+            "#12 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7125029057257602,
+          "status": "answered"
+        },
+        {
+          "id": "v06",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#12 yazmf-2026-27-guz-bitirme-takvimi",
+            "#6 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7074311768681077,
+          "status": "answered"
+        },
+        {
+          "id": "v07",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#24 yazmf-2026-27-guz-bitirme-takvimi",
+            "#32 yazmf-2026-27-guz-bitirme-takvimi",
+            "#14 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6498285592215446,
+          "status": "answered"
+        },
+        {
+          "id": "v08",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#277 fu-cap-yandal-yonergesi",
+            "#276 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7970316652024583,
+          "status": "answered"
+        },
+        {
+          "id": "v09",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#285 fu-cap-yandal-yonergesi",
+            "#282 fu-cap-yandal-yonergesi",
+            "#280 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.6828237147052464,
+          "status": "answered"
+        },
+        {
+          "id": "v10",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#72 yazmf-staj-sss",
+            "#163 mf-staj-yonergesi-guncel",
+            "#167 mf-staj-yonergesi-guncel"
+          ],
+          "topCos": 0.7575819943895234,
+          "status": "answered"
+        },
+        {
+          "id": "v11",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#257 fu-yatay-gecis-yonergesi",
+            "#258 fu-yatay-gecis-yonergesi",
+            "#254 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.6896972553659947,
+          "status": "answered"
+        },
+        {
+          "id": "v12",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#261 fu-yatay-gecis-yonergesi",
+            "#241 fu-yatay-gecis-yonergesi",
+            "#249 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.7295872182884279,
+          "status": "answered"
+        },
+        {
+          "id": "v13",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#344 fu-akademik-takvim-2026-27",
+            "#346 fu-akademik-takvim-2026-27",
+            "#342 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.67431420224564,
+          "status": "answered"
+        },
+        {
+          "id": "v14",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#230 yazmf-ume-yonergesi",
+            "#233 yazmf-ume-yonergesi",
+            "#228 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.5763038386665467,
+          "status": "answered"
+        },
+        {
+          "id": "v15",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#257 fu-yatay-gecis-yonergesi",
+            "#258 fu-yatay-gecis-yonergesi",
+            "#255 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.5344632632651602,
+          "status": "answered"
+        },
+        {
+          "id": "v16",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#18 yazmf-2026-27-guz-bitirme-takvimi",
+            "#28 yazmf-2026-27-guz-bitirme-takvimi",
+            "#24 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6668743690846101,
+          "status": "needs_clarification"
+        }
+      ]
+    },
+    {
+      "config": "hibrit + filtre",
+      "recallAt3": 0.7692307692307693,
+      "found": 10,
+      "judged": 13,
+      "leaks": 0,
+      "leakable": 0,
+      "avgMs": 85.3125,
+      "perQuestion": [
+        {
+          "id": "v01",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7401027965668198,
+          "status": "answered"
+        },
+        {
+          "id": "v02",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#211 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi",
+            "#496 yazmf-ara-sinav-2026-27-guz"
+          ],
+          "topCos": 0.6815533960907297,
+          "status": "answered"
+        },
+        {
+          "id": "v03",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#210 yazmf-ume-yonergesi",
+            "#223 yazmf-ume-yonergesi",
+            "#216 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.6918623147670817,
+          "status": "answered"
+        },
+        {
+          "id": "v04",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#212 yazmf-ume-yonergesi",
+            "#214 yazmf-ume-yonergesi",
+            "#210 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.7241597925854102,
+          "status": "answered"
+        },
+        {
+          "id": "v05",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#8 yazmf-2026-27-guz-bitirme-takvimi",
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#10 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7125029057257602,
+          "status": "answered"
+        },
+        {
+          "id": "v06",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#145 mf-bitirme-projesi-yonergesi",
+            "#24 yazmf-2026-27-guz-bitirme-takvimi",
+            "#22 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.7074311768681077,
+          "status": "answered"
+        },
+        {
+          "id": "v07",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#24 yazmf-2026-27-guz-bitirme-takvimi",
+            "#32 yazmf-2026-27-guz-bitirme-takvimi",
+            "#23 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6498285592215446,
+          "status": "needs_clarification"
+        },
+        {
+          "id": "v08",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#277 fu-cap-yandal-yonergesi",
+            "#276 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7970316652024583,
+          "status": "answered"
+        },
+        {
+          "id": "v09",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#282 fu-cap-yandal-yonergesi",
+            "#285 fu-cap-yandal-yonergesi",
+            "#281 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.6828237147052464,
+          "status": "answered"
+        },
+        {
+          "id": "v10",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#72 yazmf-staj-sss",
+            "#167 mf-staj-yonergesi-guncel",
+            "#282 fu-cap-yandal-yonergesi"
+          ],
+          "topCos": 0.7575819943895234,
+          "status": "answered"
+        },
+        {
+          "id": "v11",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#176 mf-staj-yonergesi-guncel",
+            "#178 mf-staj-yonergesi-guncel",
+            "#77 yazmf-staj-sss"
+          ],
+          "topCos": 0.6896972553659947,
+          "status": "answered"
+        },
+        {
+          "id": "v12",
+          "recall": true,
+          "leak": [],
+          "top": [
+            "#241 fu-yatay-gecis-yonergesi",
+            "#261 fu-yatay-gecis-yonergesi",
+            "#249 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.7295872182884279,
+          "status": "answered"
+        },
+        {
+          "id": "v13",
+          "recall": false,
+          "leak": [],
+          "top": [
+            "#342 fu-akademik-takvim-2026-27",
+            "#346 fu-akademik-takvim-2026-27",
+            "#345 fu-akademik-takvim-2026-27"
+          ],
+          "topCos": 0.67431420224564,
+          "status": "answered"
+        },
+        {
+          "id": "v14",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#502 yazmf-ara-sinav-2026-27-guz",
+            "#226 yazmf-ume-yonergesi",
+            "#230 yazmf-ume-yonergesi"
+          ],
+          "topCos": 0.5763038386665467,
+          "status": "answered"
+        },
+        {
+          "id": "v15",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#257 fu-yatay-gecis-yonergesi",
+            "#255 fu-yatay-gecis-yonergesi",
+            "#250 fu-yatay-gecis-yonergesi"
+          ],
+          "topCos": 0.5344632632651602,
+          "status": "answered"
+        },
+        {
+          "id": "v16",
+          "recall": null,
+          "leak": [],
+          "top": [
+            "#18 yazmf-2026-27-guz-bitirme-takvimi",
+            "#19 yazmf-2026-27-guz-bitirme-takvimi",
+            "#17 yazmf-2026-27-guz-bitirme-takvimi"
+          ],
+          "topCos": 0.6668743690846101,
+          "status": "needs_clarification"
+        }
+      ]
+    }
+  ],
+  "thresholdSweep": {
+    "0.400": 13,
+    "0.425": 13,
+    "0.450": 13,
+    "0.475": 13,
+    "0.500": 13,
+    "0.525": 13,
+    "0.550": 14,
+    "0.575": 14,
+    "0.600": 15,
+    "0.625": 15,
+    "0.650": 15
+  }
+}

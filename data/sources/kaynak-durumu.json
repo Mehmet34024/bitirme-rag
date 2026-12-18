@@ -1,0 +1,72 @@
+{
+ "yazmf-2026-27-guz-bitirme-takvimi": {
+  "etag": null,
+  "lastModified": null,
+  "rawSha256": "3514c1a93788a74dedb10a412032158c986ef40b6b9853def035cc318d37789e"
+ },
+ "yazmf-2025-26-bahar-bitirme-duyurusu": {
+  "etag": null,
+  "lastModified": null,
+  "rawSha256": "fd6fe4dc78e0b0da6fcd91745d28787f932c69682798b3ab1261256ae3ea02ab"
+ },
+ "yazmf-staj-sss": {
+  "etag": null,
+  "lastModified": null,
+  "rawSha256": "039fc32e97d0e1fb06caf6a5ceafd30d692f7f131d4f650f18f560062ccf1ed7"
+ },
+ "fu-lisans-egitim-ogretim-yonetmeligi": {
+  "etag": "\"3fb45-61cb821ecc782\"",
+  "lastModified": "Mon, 08 Jul 2024 08:23:48 GMT",
+  "rawSha256": "90ba3136ca1ccc28a00291172a5692e20350b1d9377c5e7f8c60cf4caa8746b2"
+ },
+ "mf-bitirme-projesi-yonergesi": {
+  "etag": "\"6ab1f-6290e9c7fb81b\"",
+  "lastModified": "Thu, 12 Dec 2024 08:36:32 GMT",
+  "rawSha256": "47bd0d4175e4801b370806f03257093ce2ea4bf46ed2a6acb602cd5ec0fd7a20"
+ },
+ "mf-staj-yonergesi-guncel": {
+  "etag": "\"1e893-63bafddfe66b5\"",
+  "lastModified": "Wed, 06 Aug 2025 10:33:10 GMT",
+  "rawSha256": "73bb23f5ad8e30686b640b923238709d900bb83cb7a1448b97c3812eadc040de"
+ },
+ "mf-staj-yonergesi-2021": {
+  "etag": "\"3c00d-5fc6dfb92b162\"",
+  "lastModified": "Wed, 24 May 2023 10:29:45 GMT",
+  "rawSha256": "cd2a2789166e2717cbe73f77826fdf96fdc69a085ecda17520ce9ffcd701a2c4"
+ },
+ "yazmf-ume-yonergesi": {
+  "etag": "\"2e474-6487eea54fc72\"",
+  "lastModified": "Fri, 16 Jan 2026 10:36:34 GMT",
+  "rawSha256": "e171555738a7eb602ccd053ea9aba277575792968f244f8f7bf138ef732a145b"
+ },
+ "fu-yatay-gecis-yonergesi": {
+  "etag": "\"abfd4-605f06286911d\"",
+  "lastModified": "Fri, 22 Sep 2023 10:51:03 GMT",
+  "rawSha256": "081bcd2d7ac1e95257cb6ba08333f84d491c026296bfd7832d56766ab8ed23ec"
+ },
+ "fu-cap-yandal-yonergesi": {
+  "etag": "\"7955f-6290ee80f830e\"",
+  "lastModified": "Thu, 12 Dec 2024 08:57:39 GMT",
+  "rawSha256": "91e688e46f4b1e18a53b182e7842d79c915fca43a5f14ceddb39f7e542f818c1"
+ },
+ "fu-akademik-takvim-2026-27": {
+  "etag": "\"89e73-65f9c2d0dc227\"",
+  "lastModified": "Fri, 06 Nov 2026 14:10:35 GMT",
+  "rawSha256": "e20ae513cbad4df864961ad848af7cebdd88f188a64967dfd1c0602495af005b"
+ },
+ "fu-akademik-takvim-2026-27-ilk": {
+  "etag": "\"b0b07-6567c38c319e1\"",
+  "lastModified": "Mon, 13 Jul 2026 11:16:28 GMT",
+  "rawSha256": "3fe9d680a123af689f7b15ca4c934da5aa1fce356c1d7fcf372240c175b478d2"
+ },
+ "fu-akademik-takvim-2025-26": {
+  "etag": "\"b1497-63dd15c4af9e4\"",
+  "lastModified": "Tue, 02 Sep 2025 13:21:06 GMT",
+  "rawSha256": "e51e719fddd9d62f64d20aeba86bf304b1a9474b2740b0e85a538a71565fd680"
+ },
+ "yazmf-ara-sinav-2026-27-guz": {
+  "etag": "\"54f8b-660620d3dd4fa\"",
+  "lastModified": "Mon, 16 Nov 2026 10:15:05 GMT",
+  "rawSha256": "3abc536e341f5209658ba180dd096494aef8df024b4500dd5051fc7e32f1683a"
+ }
+}

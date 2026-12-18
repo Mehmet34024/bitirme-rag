@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+# Ham indirilen belgeler yerel önbellektir; kaynak listesi data/sources altında tutulur
+data/raw/
+# Python sanal ortamı (ingest)
+.venv/
+__pycache__/
+data/parsed/
+data/chunks/
+# Model ağırlıkları önbelleği (bge-m3 ONNX ~2,3 GB)
+.cache/
+
+# Kişisel çalışma notları (yerelde kalır)
+DEVIR.txt

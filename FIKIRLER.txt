@@ -1,0 +1,31 @@
+FİKİR HAVUZU (uygulanmaz; Gün 6 kontrol noktasından sonra Mehmet seçerse plan+onay)
+Biçim: fikir | neden değerli | iş yükü
+
+- Belge değişiklik tespiti: kaynak URL'leri periyodik çekip content_sha256 farkında "belge güncellendi" uyarısı | yeni takvim yayımlandığında eski kaydın sessizce kalmasını önler | küçük
+- .docx desteği (python-docx) ile Bölüm Staj Esasları gibi Word belgelerini koleksiyona alma | bölüme özel staj kuralları şu an kapsam dışında kalıyor | küçük (öneri kapsamı PDF/HTML dediği için hoca onayı gerekebilir)
+- Takvim tablosundan yapılandırılmış kayıt çıkarımı (satır x sütun -> olay/müfredat/ders/tarih) ve tarih sorularında LLM yerine doğrudan kayıt | tarih cevaplarında sıfır uydurma riski | orta
+- Netleştirmeye olay türü adımı: soru "ara rapor" der ama birinci/ikinci/bütünleme belirtmezse erişim katmanı "Hangi ara rapor?" sorar (queryParser olay çıkarımı + retrieve.ts 3. netleştirme aşaması + context'e yeni alan -> API sözleşmesi v1 değişir) | belirsizliği kural tabanlı, modelden bağımsız çözer; şu an (16.12.2026) istem düzeyindeki B çözümü kullanılıyor | orta (pasaj metni kuralıyla ~yarım gün; parça metaverisiyle daha fazla)
+- (17.12.2026, Mehmet istedi; "Belge değişiklik tespiti" fikrinin genişletilmiş hâli) OTOMATİK GÜNCELLEME HATTI | belgeler elle güncelleniyor, Mehmet tam otomatik istiyor | orta-büyük
+    Akış: zamanlayıcı (aday: 30 dk; günlük değişen kaynak, ör. yemekhane menüsü, için) kaynak sayfaları yoklar -> ETag/Last-Modified/sha256 ile
+    "değişti mi" bakar (değişmeyen indirilmez/işlenmez) -> değişeni çıkarır, parçalar, gömer -> yayına alır.
+    Karar kuralı (Mehmet "olabilir" dedi): aynı belgenin yeni sürümü (aynı URL + aynı başlık kalıbı) TAM OTOMATİK eskisinin yerine geçer;
+    hiç görülmemiş yeni belge otomatik eklenir ama yöneticiye "kontrol et" bildirimi gider.
+    Çözülmesi gereken 3 sorun (Mehmet: "çözecek bir şey bulalım"):
+      1) Yeni belge eskisinin yerine mi geçiyor, ayrı belge mi? (Güz takvimi Bahar duyurusunu geçersiz kılmaz) -> belge kimliği: URL + başlıktaki dönem/müfredat; farklı dönem = ayrı belge.
+      2) "Yeni" neye göre? -> dosya tarihi değil, belge içindeki sürüm/yayın tarihi (ör. "06.11.2026 sürümü") esas; bulunamazsa yöneticiye sor.
+      3) Hatalı/okunamayan yükleme -> çıkarım kalite kontrolü (boş/çok kısa metin, taranmış PDF, tarih sayısı aniden düştü vb.) başarısızsa yayına alma, eskisi kalsın + bildirim.
+    ÖNCE KONTROL EDİLECEK (Mehmet: "bakıp kontrol edelim"): üniversite sitesinin robots.txt / kullanım koşulları otomatik okumaya izin veriyor mu;
+    siteye yük bindirmeyecek sıklık. Sonuca göre yol seçilecek.
+
+DONMA (18.12.2026): bu dosyadaki fikirler BİTİRME II'ye aktarıldı; Bitirme I'de yeni özellik eklenmez.
+- YAPILDI (Bitirme I): belge değişiklik tespiti -> npm run check:sources (rehber 12). Otomatik güncelleme hattının ilk adımı.
+- Bitirme II adayları: otomatik güncelleme hattı (duyuru listesi izleme, yeni sürümü otomatik yükleme + kalite kontrol),
+  .docx desteği, takvimden yapılandırılmış kayıt çıkarımı, olay türü netleştirmesi, "alıntı sorudaki şarta uyuyor mu"
+  denetimi (e20), e21 erişim kaçırması, belge sıklığı tablosu (IDF'nin her sorguda canlı hesaplanması yerine).
+- İnsansı deneme (18.12.2026) adayları: eş anlamlılar ("vize" = ara sınav, "final" = yarıyıl sonu sınavı); devam sorusu
+  bağlamı ("peki 2018 için?" önceki soruyu bilmiyor; sözleşmeye istemci tarafı geçmiş gerekir); yazım hatası düzeltme ("zmn");
+  genel takvim sorularında (final/bütünleme) bitirme takvimine çekilip müfredat sorulması (yönlendirme).
+- Cevabı özel tasarımlı PDF olarak indirme (Mehmet, 18.12.2026): soru, cevap, kaynak kartları, birebir alıntı, doğrulama
+  işareti, tarih, iz kimliği; bordo başlıklı resmî görünüm. Değer: öğrenci cevabı kaydedip paylaşabilir. Yol: hızlısı tarayıcı
+  yazdırma (@media print, paket yok, kayıt penceresi açar); iyisi PDF kütüphanesiyle tek tıkla indirme. İş: küçük-orta.
+  Karar: Bitirme II (donma + ara rapor önceliği; öneri formunda yok).
